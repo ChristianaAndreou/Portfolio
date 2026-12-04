@@ -141,6 +141,25 @@ h2{font-size:clamp(34px,4.6vw,56px);font-weight:700;letter-spacing:-.035em;line-
 .site .type{font-size:13px;color:var(--blue);font-weight:600;margin:2px 0 8px}
 .site p{font-size:14.5px;color:var(--grey)}
 
+/* fashion */
+.look{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;padding:40px 0;border-top:1px solid var(--line)}
+.look-n{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+.look h3{font-size:28px;font-weight:700;letter-spacing:-.025em;line-height:1.15;margin-bottom:14px}
+.look p{color:var(--grey);margin-bottom:12px}
+.look p.small{font-size:14px}
+blockquote{margin-top:20px;border-left:3px solid var(--blue);padding:4px 0 4px 18px;font-size:19px;font-weight:600;letter-spacing:-.01em}
+blockquote span{display:block;font-size:14px;font-weight:400;color:var(--grey);margin-top:4px}
+.look-gal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.look-gal figure{border-radius:var(--r);overflow:hidden;cursor:zoom-in;aspect-ratio:3/2}
+.look-gal figure:first-child{grid-column:span 2}
+.look-gal img{height:100%;object-fit:cover;transition:transform .5s}
+.look-gal figure:hover img,.board figure:hover img{transform:scale(1.03)}
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;align-content:start}
+.board figure{border-radius:10px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;aspect-ratio:1/1.414}
+.board figure:first-child{grid-column:span 2;grid-row:span 2}
+.board img{height:100%;object-fit:cover;transition:transform .5s}
+.credit{font-size:12.5px;color:var(--grey2);margin-top:8px}
+@media (max-width:900px){.look{grid-template-columns:1fr}.board{grid-template-columns:repeat(3,1fr)}}
 /* about */
 #about h2 .bl{color:var(--blue)}
 .ab-top{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:56px}
@@ -228,6 +247,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
         <a href="#site-chronospace">ChronoSpace Ltd</a>
       </div>
     </li>
+    <li><a href="#fashion" class="top">Fashion Show</a></li>
     <li><a href="#about" class="top">About</a></li>
   </ul>
   <a href="#contact" class="btn">Contact</a>
@@ -359,7 +379,41 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
   <div class="sites" id="siteGrid"></div>
 </div></section>
 
-<div class="part" id="about-part"><div class="wrap"><span>04</span><h2>About</h2></div></div>
+<div class="part" id="fashion-part"><div class="wrap"><span>04</span><h2>Creative Project</h2></div></div>
+
+<section id="fashion"><div class="wrap">
+  <div class="sh">
+    <div class="rv">
+      <div class="num">Volunteering · Fashion designer &amp; model</div>
+      <h2>Turn Trash Into Fashion</h2>
+      <div class="meta"><span class="pill">Concept &amp; design</span><span class="pill">Upcycling</span><span class="pill">Runway model</span><span class="pill">Social message</span></div>
+    </div>
+    <p class="rv">The 1st Student Charity Fashion Show at Cyprus University of Technology (8 November 2026). I volunteered as a fashion designer and model, creating looks from recycled materials, each one carrying a message about the environment.</p>
+  </div>
+
+  <div class="look rv">
+    <div class="look-txt">
+      <div class="look-n">Look 01 · Fire</div>
+      <h3>A cry for the nature we are losing</h3>
+      <p>Inspired by forest wildfires: a suffocating climate and trees left without breath. The transparent plastic stands for that suffocation, the trees that can no longer breathe as they burn.</p>
+      <blockquote>“Η μόδα έχει τιμή, το περιβάλλον πληρώνει το κόστος.”<span>Fashion has a price, and the environment pays the cost.</span></blockquote>
+    </div>
+    <div class="look-gal" id="fireGrid"></div>
+  </div>
+
+  <div class="look rv">
+    <div class="look-txt">
+      <div class="look-n">Look 02 · Air</div>
+      <h3>A second chance, a more sustainable tomorrow</h3>
+      <p>A petal dress inspired by Dior's Summer 2027 collection, made entirely from white and pink garbage bags and leftover fabrics. Every petal was cut by hand, and it was my first time on a sewing machine. The dress and its creative-process board were later exhibited at EcoForward Cyprus.</p>
+      <p class="small">Fashion mentor: Ariana Papadopoulou, fashion designer.</p>
+    </div>
+    <div class="board" id="boardGrid"></div>
+  </div>
+  <p class="credit rv">Runway photos: Lemesos newspaper (elemesos.com) and CUTingedge.</p>
+</div></section>
+
+<div class="part" id="about-part"><div class="wrap"><span>05</span><h2>About</h2></div></div>
 
 <section id="about"><div class="wrap">
   <div class="ab-top">
@@ -493,6 +547,11 @@ $("#djGrid").innerHTML = dj.map((src,i)=>`<figure class="rv" data-set="djshep" d
 const zz = Array.from({length:ZIRCONZONE_COUNT},(_,i)=>`assets/img/zirconzone/${String(i+1).padStart(2,"0")}.jpg`);
 lbSets.zirconzone = zz;
 $("#zzGrid").innerHTML = zz.map((src,i)=>`<figure class="rv${i===zz.length-1?' wide':''}" data-set="zirconzone" data-i="${i}"><img loading="lazy" src="${src}" alt="ZirconZone photo ${i+1}"></figure>`).join("");
+
+lbSets.fire = Array.from({length:5},(_,i)=>`assets/img/fashion/fire-${i+1}.jpg`);
+$("#fireGrid").innerHTML = lbSets.fire.map((src,i)=>`<figure data-set="fire" data-i="${i}"><img loading="lazy" src="${src}" alt="Fire look on the runway ${i+1}"></figure>`).join("");
+lbSets.board = Array.from({length:5},(_,i)=>`assets/img/fashion/board-${i+1}.jpg`);
+$("#boardGrid").innerHTML = lbSets.board.map((src,i)=>`<figure data-set="board" data-i="${i}"><img loading="lazy" src="${src}" alt="Creative process board page ${i+1}"></figure>`).join("");
 
 const empty = (t,s) => `<div class="empty rv"><b>${t}</b>${s}</div>`;
 
