@@ -141,6 +141,25 @@ h2{font-size:clamp(34px,4.6vw,56px);font-weight:700;letter-spacing:-.035em;line-
 .site .type{font-size:13px;color:var(--blue);font-weight:600;margin:2px 0 8px}
 .site p{font-size:14.5px;color:var(--grey)}
 
+/* about */
+#about h2 .bl{color:var(--blue)}
+.ab-top{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:56px}
+.ab-text p{color:var(--grey);margin-bottom:12px}
+.ab-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+.ab-h{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:16px}
+.tl{border-top:1px solid var(--black)}
+.ti{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.td{font-size:13px;color:var(--grey2);font-weight:500;padding-top:2px}
+.ti b,.it b{display:block;font-size:16px;font-weight:600;letter-spacing:-.01em}
+.ti span,.it span{display:block;font-size:14px;color:var(--blue);margin:2px 0 6px}
+.ti p,.it p{font-size:14.5px;color:var(--grey)}
+.ab-cards{display:grid;gap:16px}
+.card{border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;background:#fff}
+.card .ab-h{margin-bottom:10px}
+.it{padding:10px 0;border-top:1px solid var(--line)}
+.it:first-of-type{border-top:0;padding-top:0}
+.it span{color:var(--grey)}
+@media (max-width:900px){.ab-top,.ab-grid{grid-template-columns:1fr}.ti{grid-template-columns:1fr;gap:4px}}
 /* contact */
 .contact{background:var(--black);color:#fff;border-radius:24px;padding:80px 56px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:end}
 .contact h2{font-size:clamp(38px,5.4vw,68px)}
@@ -209,6 +228,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
         <a href="#site-chronospace">ChronoSpace Ltd</a>
       </div>
     </li>
+    <li><a href="#about" class="top">About</a></li>
   </ul>
   <a href="#contact" class="btn">Contact</a>
 </div></nav>
@@ -337,6 +357,56 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
     <p class="rv">Websites I designed and built.</p>
   </div>
   <div class="sites" id="siteGrid"></div>
+</div></section>
+
+<div class="part" id="about-part"><div class="wrap"><span>04</span><h2>About</h2></div></div>
+
+<section id="about"><div class="wrap">
+  <div class="ab-top">
+    <div class="rv">
+      <div class="num">About me</div>
+      <h2>Communication &amp; digital marketing, <span class="bl">from strategy to content.</span></h2>
+    </div>
+    <div class="rv ab-text">
+      <p>I hold an MSc in Experiential &amp; Digital Marketing Communications and a BSc in Communication &amp; Internet Studies from Cyprus University of Technology.</p>
+      <p>I create content, manage social media and build websites for brands. My research on AI and social media received a Best Paper Award at SMAP 2025.</p>
+    </div>
+  </div>
+
+  <div class="ab-grid">
+    <div class="rv">
+      <h3 class="ab-h">Experience</h3>
+      <div class="tl">
+        <div class="ti"><div class="td">Jul 2026 – Aug 2026</div><div><b>Business Development &amp; Marketing Specialist</b><span>Neura Energy · Internship via the Research and Innovation Foundation (RIF)</span><p>Content creation and social media management, marketing and business development strategies, market and competitor research, partner and client outreach.</p></div></div>
+        <div class="ti"><div class="td">Ongoing</div><div><b>Founder</b><span>Brand Waves · Digital marketing agency</span><p>Social media management, content creation, graphic design, web design and product photography for brands.</p></div></div>
+        <div class="ti"><div class="td">Jul 2021 – Sep 2023</div><div><b>Associate Researcher</b><span>Cyprus University of Technology</span><p>Also Teaching Assistant at the Department of Public Communication (Sep 2021 – May 2023), for Collective Intelligence, Digital Research: Internet &amp; Social Media and Statistics, and Special Research Associate at the Learning Enhancement and Development Network (Oct – Nov 2022).</p></div></div>
+        <div class="ti"><div class="td">Jun 2020 – Jul 2020</div><div><b>Student Intern, Applied Communication / Marketing</b><span>House of Brands</span><p>Web development and design, social media management, a digital marketing and communication plan, and data analysis and reporting for ad campaigns.</p></div></div>
+      </div>
+    </div>
+
+    <div class="ab-cards">
+      <div class="card rv">
+        <h3 class="ab-h">Education</h3>
+        <div class="it"><b>MSc Experiential &amp; Digital Marketing Communications</b><span>Cyprus University of Technology · 2024 – 2026 · Grade 7.9</span><p>Thesis: Bias by Design in Large Language Model-Based Review Annotation.</p></div>
+        <div class="it"><b>BSc Communication &amp; Internet Studies</b><span>Cyprus University of Technology · 2017 – 2021</span><p>Thesis: The perceived transparency of advertisements on social media.</p></div>
+      </div>
+      <div class="card rv">
+        <h3 class="ab-h">Awards</h3>
+        <div class="it"><b>Best Paper Award, SMAP 2025</b><span>20th International Workshop on Semantic and Social Media Adaptation &amp; Personalization · Dec 2025</span></div>
+        <div class="it"><b>Photography Honourable Mention, “Our Sea”: Golden Hour</b><span>Youth Makerspace Larnaka &amp; Cyprus Youth Organization · 2021</span></div>
+      </div>
+      <div class="card rv">
+        <h3 class="ab-h">Volunteering</h3>
+        <div class="it"><b>Fashion Designer &amp; Model</b><span>Cyprus University of Technology · 1st Student Charity Fashion Show “Turn Trash Into Fashion”</span><p>Designed outfits from recycled materials and walked in the show to promote sustainable fashion. My upcycled dress was then exhibited at EcoForward Cyprus.</p></div>
+      </div>
+      <div class="card rv">
+        <h3 class="ab-h">Publications &amp; certificates</h3>
+        <div class="it"><b>3 research publications</b><span>Including MDPI (2026) and SMAP 2025, on bias in AI-based review annotation</span></div>
+        <div class="it"><b>ECDL</b><span>Cyprus Computer Societies</span></div>
+        <div class="it"><b>Europass Soft Skills</b><span>Europass · 2024</span></div>
+      </div>
+    </div>
+  </div>
 </div></section>
 
 <section id="contact" style="border-bottom:0"><div class="wrap">
