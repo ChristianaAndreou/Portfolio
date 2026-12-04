@@ -32,7 +32,7 @@ nav{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.9);backdrop-fi
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{font-weight:700;font-size:16px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
 .brand i{width:28px;height:28px;border-radius:8px;background:var(--black);color:#fff;font-style:normal;font-size:12px;display:grid;place-items:center;letter-spacing:0}
-nav ul{display:flex;gap:30px;list-style:none;font-size:14px;font-weight:500;color:var(--grey)}
+nav ul{display:flex;gap:22px;list-style:none;font-size:14px;font-weight:500;color:var(--grey)}
 nav ul a:hover{color:var(--black)}
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--black);color:#fff;padding:10px 18px;border-radius:999px;font-weight:600;font-size:14px;transition:background .2s}
 .btn:hover{background:var(--blue)}
@@ -50,11 +50,11 @@ h1{font-size:clamp(48px,8vw,104px);font-weight:700;letter-spacing:-.045em;line-h
 .role b{color:var(--black);font-weight:600}
 .hero .ctas{display:flex;gap:10px;margin-top:36px;flex-wrap:wrap}
 
-.index{display:grid;grid-template-columns:repeat(6,1fr);margin-top:80px;border-top:1px solid var(--black)}
+.index{display:grid;grid-template-columns:repeat(7,1fr);margin-top:80px;border-top:1px solid var(--black)}
 .index a{padding:18px 18px 4px 0;display:block;border-right:1px solid var(--line);margin-right:18px;transition:color .2s}
 .index a:last-child{border-right:0}
 .index a span{display:block;font-size:12px;font-weight:600;color:var(--grey2);margin-bottom:6px}
-.index a b{font-size:15.5px;font-weight:600;letter-spacing:-.01em}
+.index a b{font-size:14.5px;font-weight:600;letter-spacing:-.01em}
 .index a:hover{color:var(--blue)}
 
 /* sections */
@@ -73,10 +73,11 @@ h2{font-size:clamp(34px,4.6vw,56px);font-weight:700;letter-spacing:-.035em;line-
 .masonry figure:hover img{transform:scale(1.02)}
 
 .sq5{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.sq5.three{grid-template-columns:repeat(3,1fr);gap:16px}
 .sq5 figure{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);cursor:zoom-in}
 .sq5 img{aspect-ratio:1;object-fit:cover;transition:transform .5s}
 .sq5 figure:hover img{transform:scale(1.03)}
-@media (max-width:900px){.sq5{grid-template-columns:1fr 1fr;gap:10px}}
+@media (max-width:900px){.sq5,.sq5.three{grid-template-columns:1fr 1fr;gap:10px}}
 /* video grid */
 .vgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .vcard .frame{aspect-ratio:9/16;border-radius:var(--r);overflow:hidden;background:var(--black);position:relative;cursor:pointer}
@@ -154,6 +155,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
     <li><a href="#neura">Neura Energy</a></li>
     <li><a href="#brandwaves">Brand Waves</a></li>
     <li><a href="#araxe">Άραξε και Άκου</a></li>
+    <li><a href="#djshep">DJ Shep</a></li>
     <li><a href="#boucles">Boucles Project</a></li>
     <li><a href="#prozis">Prozis</a></li>
     <li><a href="#websites">Websites</a></li>
@@ -173,9 +175,10 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
     <a href="#neura"><span>01</span><b>Neura Energy</b></a>
     <a href="#brandwaves"><span>02</span><b>Brand Waves</b></a>
     <a href="#araxe"><span>03</span><b>Άραξε και Άκου</b></a>
-    <a href="#boucles"><span>04</span><b>Boucles Project</b></a>
-    <a href="#prozis"><span>05</span><b>Prozis</b></a>
-    <a href="#websites"><span>06</span><b>Websites</b></a>
+    <a href="#djshep"><span>04</span><b>DJ Shep</b></a>
+    <a href="#boucles"><span>05</span><b>Boucles Project</b></a>
+    <a href="#prozis"><span>06</span><b>Prozis</b></a>
+    <a href="#websites"><span>07</span><b>Websites</b></a>
   </div>
 </div></header>
 
@@ -215,10 +218,22 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
   <div class="sq5" id="araxeGrid"></div>
 </div></section>
 
+<section id="djshep"><div class="wrap">
+  <div class="sh">
+    <div class="rv">
+      <div class="num">04 · Social media management</div>
+      <h2>DJ Shep</h2>
+      <div class="meta"><span class="pill">Social media management</span><span class="pill">Graphic design</span><span class="pill">Events &amp; nightlife</span></div>
+    </div>
+    <p class="rv">Promotional posts for DJ Shep (Andreas Voskos), covering bookings, events and parties.</p>
+  </div>
+  <div class="sq5 three" id="djGrid"></div>
+</div></section>
+
 <section id="boucles"><div class="wrap">
   <div class="sh">
     <div class="rv">
-      <div class="num">04 · PR collaboration</div>
+      <div class="num">05 · PR collaboration</div>
       <h2>Boucles Project</h2>
       <div class="meta"><span class="pill">Video</span><span class="pill">Reels</span><span class="pill">Beauty · Curly hair</span></div>
     </div>
@@ -230,7 +245,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
 <section id="prozis"><div class="wrap">
   <div class="sh">
     <div class="rv">
-      <div class="num">05 · PR collaboration</div>
+      <div class="num">06 · PR collaboration</div>
       <h2>Prozis</h2>
       <div class="meta"><span class="pill">Photography</span><span class="pill">Product content</span></div>
     </div>
@@ -242,7 +257,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
 <section id="websites"><div class="wrap">
   <div class="sh">
     <div class="rv">
-      <div class="num">06 · Web design</div>
+      <div class="num">07 · Web design</div>
       <h2>Websites</h2>
       <div class="meta"><span class="pill">Design</span><span class="pill">Development</span><span class="pill">WordPress</span></div>
     </div>
@@ -286,7 +301,8 @@ const PROFILE = {
 
 const NEURA_COUNT = 19;
 const BRANDWAVES_COUNT = 7;
-const ARAXE_COUNT = 10;        /* assets/img/araxe/01.jpg … */   /* assets/img/brandwaves/01.jpg … */
+const ARAXE_COUNT = 10;
+const DJSHEP_COUNT = 3;        /* assets/img/djshep/01.jpg … */        /* assets/img/araxe/01.jpg … */   /* assets/img/brandwaves/01.jpg … */
 
 /* Example: { file:"boucles-1.mp4", title:"3 curly hairstyles" } */
 const BOUCLES_VIDEOS = [];
@@ -325,6 +341,10 @@ $("#bwGrid").innerHTML = bw.map((src,i)=>`<figure class="rv" data-set="brandwave
 const ax = Array.from({length:ARAXE_COUNT},(_,i)=>`assets/img/araxe/${String(i+1).padStart(2,"0")}.jpg`);
 lbSets.araxe = ax;
 $("#araxeGrid").innerHTML = ax.map((src,i)=>`<figure class="rv" data-set="araxe" data-i="${i}"><img loading="lazy" src="${src}" alt="Άραξε και Άκου post ${i+1}"></figure>`).join("");
+
+const dj = Array.from({length:DJSHEP_COUNT},(_,i)=>`assets/img/djshep/${String(i+1).padStart(2,"0")}.jpg`);
+lbSets.djshep = dj;
+$("#djGrid").innerHTML = dj.map((src,i)=>`<figure class="rv" data-set="djshep" data-i="${i}"><img loading="lazy" src="${src}" alt="DJ Shep post ${i+1}"></figure>`).join("");
 
 const empty = (t,s) => `<div class="empty rv"><b>${t}</b>${s}</div>`;
 
