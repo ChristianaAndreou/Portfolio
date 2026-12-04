@@ -237,13 +237,17 @@ h1 span{color:var(--blue)}
 .sem li b{display:block;font-size:14px;color:var(--black);font-weight:600}
 @media (max-width:1000px){.ab-row,.sem ul{grid-template-columns:1fr}.sem{padding:0 20px}}
 .events{margin-top:40px}
-.evg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.evg{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.ev.hl{background:var(--blue)}
+.ev.hl .evd{color:#fff}
+.ev.hl p{color:rgba(255,255,255,.8)}
+.ev.hl:after{background:radial-gradient(circle,rgba(255,255,255,.25),transparent 65%)}
 .ev{border-radius:var(--r);padding:24px;background:var(--black);color:#fff;position:relative;overflow:hidden;min-height:170px;display:flex;flex-direction:column}
 .ev:after{content:"";position:absolute;width:220px;height:220px;right:-90px;bottom:-110px;background:radial-gradient(circle,rgba(31,78,232,.55),transparent 65%)}
 .evd{font-size:12.5px;font-weight:600;color:var(--blue-light);margin-bottom:auto;padding-bottom:22px}
 .ev b{font-family:var(--disp);font-size:19px;font-weight:600;letter-spacing:-.015em;line-height:1.2;position:relative;z-index:1}
 .ev p{font-size:13.5px;color:#9a9ea6;margin-top:6px;position:relative;z-index:1}
-@media (max-width:1000px){.evg{grid-template-columns:1fr 1fr}}
+@media (max-width:1100px){.evg{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.evg{grid-template-columns:1fr}}
 /* ---------- contact ---------- */
 .contact{background:var(--black);color:#fff;border-radius:32px;padding:90px 64px;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:end;position:relative;overflow:hidden}
@@ -593,6 +597,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
   <div class="events">
     <h3 class="ab-h rv">Events &amp; conferences</h3>
     <div class="evg">
+      <div class="ev hl rv"><div class="evd">Nov 2026 · Exhibitor</div><b>EcoForward Cyprus</b><p>Exhibited my upcycled dress and its creative-process board from “Turn Trash Into Fashion”.</p></div>
       <div class="ev rv"><div class="evd">May 2025</div><b>Reflect Festival 2025</b><p>Tech &amp; entrepreneurship festival in Limassol.</p></div>
       <div class="ev rv"><div class="evd">Mar 2025</div><b>Shaping the Wine Tourism Identity &amp; Image of Cyprus</b><p>XDMarComs@CUT &amp; HAO-Dimitra.</p></div>
       <div class="ev rv"><div class="evd">Oct 2024</div><b>Marketing Next 2024</b><p>Marketing conference.</p></div>
@@ -600,8 +605,9 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
     </div>
   </div>
   <details class="sem rv">
-    <summary><span>All seminars, conferences &amp; workshops</span><em>12</em></summary>
+    <summary><span>All seminars, conferences &amp; workshops</span><em>13</em></summary>
     <ul>
+      <li><b>EcoForward Cyprus</b>Exhibitor · Nov 2026</li>
       <li><b>Reflect Festival 2025</b>Tech &amp; Entrepreneurship Festival · May 2025</li>
       <li><b>Shaping the Wine Tourism Identity &amp; Image of Cyprus</b>XDMarComs@CUT / HAO-Dimitra · Mar 2025</li>
       <li><b>Creating Accessible and Inclusive Spaces</b>Diversity Charter Cyprus · Nov 2024</li>
