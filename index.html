@@ -262,7 +262,11 @@ h1 span{color:var(--blue)}
 .evrole{font-size:12px;font-weight:600;padding:5px 11px;border-radius:999px;background:var(--soft);color:var(--ink2)}
 .evrow.hl .evrole{background:var(--blue);color:#fff}
 .evbody h4{font-family:var(--disp);font-size:clamp(22px,2.4vw,30px);font-weight:700;letter-spacing:-.03em;line-height:1.15;margin-bottom:8px}
-.evbody p{color:var(--grey);font-size:15.5px;max-width:560px}
+.evbody .evtx{color:var(--grey);font-size:15.5px;max-width:620px}
+.evtk{display:block;margin:16px 0 8px;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.evul{list-style:none;display:grid;gap:6px}
+.evul li{padding-left:22px;position:relative;color:var(--ink2);font-weight:500}
+.evul li:before{content:"";position:absolute;left:0;top:11px;width:12px;height:2px;background:var(--blue)}
 .evpics{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:260px}
 .evpics figure{border-radius:14px;overflow:hidden;position:relative;cursor:zoom-in;margin:0;box-shadow:none}
 .evpics figure:first-child{grid-row:span 2}
@@ -708,7 +712,7 @@ const WEBSITES = [
 /* Events: add photos in assets/img/events/<id>/01.jpg … and set photos:N */
 const EVENTS = [
   { id:"ecoforward", date:"Nov 2026", role:"Exhibitor", title:"EcoForward Cyprus",
-    text:"Exhibited my upcycled dress and its creative-process board from the “Turn Trash Into Fashion” student fashion show.", photos:0 },
+    text:"Our 1st CUT Student Fashion Show team was invited to exhibit at EcoForward Cyprus in Limassol. We showed our garments next to presentation boards of each designer's creative journey, from inspiration and sketches to materials, construction and the final runway looks. I presented my upcycled petal dress, talked with visitors and professionals about our materials and process, and attended talks on sustainability in practice across Cyprus.<span class='evtk'>What I took away</span><ul class='evul'><li>Waste is often a design problem, not a material one.</li><li>Creativity and responsibility can go hand in hand.</li><li>Meaningful change grows through collaboration and shared ideas.</li></ul>", photos:0 },
   { id:"cloudtech", date:"May 2026", role:"Attendee", title:"Cloud Tech Expo 2026",
     text:"Cloud technology &amp; innovation expo by Chrisons Technologies.", photos:0 },
   { id:"reflect", date:"May 2025", role:"Attendee", title:"Reflect Festival 2025",
@@ -754,7 +758,7 @@ document.getElementById("evList").innerHTML = EVENTS.map((e,k)=>{
   const pics = has ? `<div class="evpics">${g.files.slice(0,3).map((f,i)=>`<figure class="slide" data-gal="ev-${e.id}" data-i="${i}" style="height:auto"><img loading="lazy" src="${f}" alt="${g.name} ${i+1}"><span class="zoom">${ICON_ZOOM}</span>${i===2&&g.files.length>3?`<span class="more">+${g.files.length-3}</span>`:""}</figure>`).join("")}</div>` : "";
   return `<article class="evrow rv${has?" has":""}${e.role==="Exhibitor"?" hl":""}">
     <div class="evmeta"><span class="evdate">${e.date}</span><span class="evrole">${e.role}</span></div>
-    <div class="evbody"><h4>${e.title}</h4><p>${e.text}</p></div>${pics}</article>`;
+    <div class="evbody"><h4>${e.title}</h4><div class="evtx">${e.text}</div></div>${pics}</article>`;
 }).join("");
 
 /* rails */
