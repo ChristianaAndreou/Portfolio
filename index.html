@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christiana Andreou — Social Media Manager & Content Creator</title>
+<meta name="description" content="Christiana Andreou, social media manager and content creator in Cyprus. Reels, product photography, brand identity and websites for brands with personality.">
+<meta property="og:title" content="Christiana Andreou — Social Media & Content">
+<meta property="og:description" content="Reels, photography, brand identity and websites. Cyprus.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%231a1714'/><text x='50' y='66' font-family='Georgia' font-style='italic' font-size='46' fill='%23f6f1ea' text-anchor='middle'>ca</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,50;1,9..144,300..600,50&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f1ea; --bg2:#efe8de; --ink:#1a1714; --ink2:#3b342d; --muted:#7a7066; --line:#ddd3c6;
+  --accent:#d8461b; --paper:#fffcf7;
+  --display:"Fraunces", Georgia, serif;
+  --body:"Manrope", system-ui, sans-serif;
+  --r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,video{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:1260px;margin:0 auto;padding:0 32px}
+.label{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+em{font-style:italic;font-variation-settings:"SOFT" 100}
+::selection{background:var(--accent);color:#fff}
+
+/* grain */
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.05;
+  background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+
+/* nav */
+nav{position:fixed;top:14px;left:0;right:0;z-index:50}
+nav .in{max-width:1260px;margin:0 auto;padding:0 20px}
+nav .bar{display:flex;align-items:center;justify-content:space-between;background:rgba(255,252,247,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(221,211,198,.8);border-radius:999px;padding:8px 8px 8px 22px}
+.wordmark{font-family:var(--display);font-size:21px;text-decoration:none;font-weight:400;letter-spacing:-.01em}
+.wordmark em{color:var(--accent)}
+nav ul{display:flex;gap:28px;list-style:none;font-size:14.5px;font-weight:600}
+nav ul a{text-decoration:none;color:var(--ink2)}
+nav ul a:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--ink);color:var(--bg);padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14.5px;transition:transform .2s,background .2s;border:1.5px solid var(--ink)}
+.btn:hover{transform:translateY(-2px);background:var(--accent);border-color:var(--accent)}
+.btn.line{background:transparent;color:var(--ink)}
+.btn.line:hover{color:#fff}
+.dot{width:8px;height:8px;border-radius:50%;background:#3fb56b;box-shadow:0 0 0 4px rgba(63,181,107,.2);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(63,181,107,0)}}
+
+/* hero */
+.hero{padding:150px 0 70px;display:grid;grid-template-columns:1.25fr .75fr;gap:60px;align-items:center}
+.avail{display:inline-flex;align-items:center;gap:10px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:7px 16px 7px 13px;font-size:13.5px;font-weight:600}
+h1{font-family:var(--display);font-weight:300;font-size:clamp(48px,7.4vw,104px);line-height:.98;letter-spacing:-.035em;margin:26px 0 28px}
+h1 em{color:var(--accent);font-weight:400}
+.lead{font-size:19px;color:var(--ink2);max-width:560px}
+.ctas{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
+.portrait{position:relative;aspect-ratio:4/5;border-radius:200px 200px var(--r) var(--r);overflow:hidden;background:var(--bg2)}
+.portrait .mono{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(120% 90% at 30% 10%,#f0b79c 0%,#d8461b 45%,#5a1f0c 100%)}
+.portrait .mono span{font-family:var(--display);font-style:italic;font-size:150px;color:rgba(255,252,247,.92);font-weight:300;letter-spacing:-.04em}
+.chip{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px 16px;box-shadow:0 18px 40px -20px rgba(26,23,20,.35);font-size:13px;line-height:1.3}
+.chip b{display:block;font-family:var(--display);font-weight:400;font-size:26px;line-height:1}
+.chip.a{left:-34px;bottom:70px}
+.chip.b{right:-20px;top:60px}
+.hero-r{position:relative}
+
+/* marquee */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:22px 0;background:var(--bg2)}
+.track{display:flex;gap:46px;width:max-content;animation:scroll 38s linear infinite}
+.track span{font-family:var(--display);font-size:34px;font-weight:300;white-space:nowrap;display:flex;align-items:center;gap:46px}
+.track span:after{content:"✦";font-size:16px;color:var(--accent)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:110px 0}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:56px}
+h2{font-family:var(--display);font-weight:300;font-size:clamp(40px,5.4vw,74px);line-height:1;letter-spacing:-.03em;margin-top:14px}
+h2 em{color:var(--accent);font-weight:400}
+.head p{color:var(--muted);max-width:430px;justify-self:end}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}
+.svc{padding:28px 26px 10px 0;border-right:1px solid var(--line);margin-right:26px}
+.svc:last-child{border-right:0;margin-right:0}
+.svc .n{font-family:var(--display);font-style:italic;color:var(--accent);font-size:18px}
+.svc h3{font-family:var(--display);font-weight:400;font-size:27px;line-height:1.1;margin:10px 0 12px}
+.svc p{font-size:15px;color:var(--muted)}
+
+/* reels */
+.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.reel .screen{aspect-ratio:9/16;border-radius:var(--r);overflow:hidden;position:relative;background:var(--ink);box-shadow:0 24px 50px -28px rgba(26,23,20,.55)}
+.reel video{cursor:pointer}
+.reel .cap{padding:14px 4px 0}
+.reel .cap b{display:block;font-family:var(--display);font-weight:400;font-size:21px;line-height:1.2}
+.reel .cap span{font-size:13px;color:var(--muted)}
+.play{position:absolute;left:16px;bottom:16px;width:48px;height:48px;border-radius:50%;background:rgba(255,252,247,.92);display:grid;place-items:center;pointer-events:none;transition:opacity .25s,transform .25s}
+.play:after{content:"";border-left:13px solid var(--ink);border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px}
+.reel.playing .play{opacity:0;transform:scale(.8)}
+.reel .tagb{position:absolute;top:14px;left:14px;background:rgba(26,23,20,.55);backdrop-filter:blur(8px);color:#fff;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:999px;pointer-events:none}
+
+/* placeholder */
+.ph{width:100%;height:100%;position:relative;display:grid;place-items:center;overflow:hidden;
+  background:radial-gradient(120% 100% at 20% 0%,color-mix(in srgb,var(--b,#888) 55%,#fff) 0%,var(--b,#888) 55%,color-mix(in srgb,var(--b,#888) 60%,#000) 100%)}
+.ph span{font-family:var(--display);font-style:italic;font-weight:300;font-size:clamp(28px,4vw,54px);color:rgba(255,255,255,.88);letter-spacing:-.02em;text-align:center;padding:10px;line-height:1}
+
+/* brands */
+.case{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;padding:60px 0;border-top:1px solid var(--line)}
+.case:last-child{border-bottom:1px solid var(--line)}
+.case .top{display:flex;align-items:center;gap:14px}
+.case .idx{font-family:var(--display);font-style:italic;font-size:18px;color:var(--muted)}
+.case .role{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--b)}
+.case h3{font-family:var(--display);font-weight:300;font-size:clamp(40px,4.6vw,60px);line-height:1;letter-spacing:-.025em;margin:14px 0 18px}
+.case .desc{color:var(--ink2);margin-bottom:22px;font-size:17px}
+.did{list-style:none;margin-bottom:24px}
+.did li{padding:11px 0 11px 30px;position:relative;border-bottom:1px dashed var(--line);font-size:15.5px}
+.did li:before{content:"";position:absolute;left:2px;top:19px;width:14px;height:1.5px;background:var(--b)}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.pal{display:flex;align-items:center}
+.pal i{width:26px;height:26px;border-radius:50%;border:2px solid var(--bg);margin-left:-7px}
+.pal i:first-child{margin-left:0}
+.links{display:flex;gap:18px;font-size:14.5px;font-weight:700}
+.links a{text-decoration:none;border-bottom:1.5px solid var(--b);padding-bottom:1px}
+.links a:hover{color:var(--b)}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}
+.tag{font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+.gallery{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:92px;gap:12px;align-content:start}
+.gallery figure{border-radius:16px;overflow:hidden;background:var(--bg2)}
+.gallery figure:nth-child(1){grid-column:span 4;grid-row:span 4}
+.gallery figure:nth-child(2),.gallery figure:nth-child(3){grid-column:span 2;grid-row:span 2}
+.gallery figure:nth-child(n+4){grid-column:span 2;grid-row:span 2}
+.gallery img{transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.gallery figure:hover img{transform:scale(1.05)}
+
+.gallery figure:not(:first-child) .ph span{font-size:18px}
+/* sites */
+.sites{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.site{text-decoration:none;display:block;group:x}
+.site .frame{border-radius:var(--r);overflow:hidden;background:var(--paper);border:1px solid var(--line);transition:transform .35s,box-shadow .35s}
+.site:hover .frame{transform:translateY(-6px);box-shadow:0 30px 50px -30px rgba(26,23,20,.45)}
+.site .chrome{display:flex;align-items:center;gap:6px;padding:11px 14px;border-bottom:1px solid var(--line);font-size:11.5px;color:var(--muted)}
+.site .chrome i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.site .chrome u{text-decoration:none;margin-left:10px;background:var(--bg);border-radius:6px;padding:3px 10px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site .shot{aspect-ratio:16/10.5;overflow:hidden}
+.site .shot img{object-position:top}
+.site h4{font-family:var(--display);font-weight:400;font-size:27px;margin:20px 0 6px;display:flex;justify-content:space-between;align-items:center}
+.site h4:after{content:"↗";font-size:20px;color:var(--accent);transition:transform .25s}
+.site:hover h4:after{transform:translate(3px,-3px)}
+.site p{font-size:15px;color:var(--muted)}
+
+/* toolkit */
+.kit{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:30px}
+.box h4{font-family:var(--display);font-weight:400;font-size:24px;margin-bottom:16px}
+.box .tags{margin:0}
+
+/* about */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
+.about .big{font-family:var(--display);font-weight:300;font-size:clamp(26px,2.6vw,36px);line-height:1.25;letter-spacing:-.015em;margin-bottom:26px}
+.about .big em{color:var(--accent)}
+.about p{color:var(--ink2);margin-bottom:16px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:30px}
+.facts div{background:var(--bg);padding:18px 20px;font-size:14.5px}
+.facts b{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+
+/* contact */
+.contact{background:var(--ink);color:var(--bg);border-radius:36px;padding:90px 60px;position:relative;overflow:hidden}
+.contact:after{content:"";position:absolute;width:520px;height:520px;right:-160px;top:-200px;border-radius:50%;background:radial-gradient(circle,#d8461b 0%,transparent 65%);opacity:.55}
+.contact h2{font-size:clamp(46px,7vw,100px);position:relative;z-index:1;max-width:900px}
+.contact p{color:rgba(246,241,234,.65);max-width:500px;margin:22px 0 34px;position:relative;z-index:1}
+.contact .ctas{position:relative;z-index:1}
+.contact .btn{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+.contact .btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.contact .btn.line{background:transparent;color:var(--bg);border-color:rgba(246,241,234,.35)}
+footer{display:flex;justify-content:space-between;padding:34px 0 46px;font-size:13.5px;color:var(--muted)}
+
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  nav ul{display:none}
+  .hero{grid-template-columns:1fr;padding-top:120px;gap:50px}
+  .hero-r{max-width:380px}
+  .chip.a{left:-10px}.chip.b{right:-10px}
+  .head,.case,.about{grid-template-columns:1fr;gap:28px}
+  .head p{justify-self:start}
+  .services{grid-template-columns:1fr 1fr}
+  .svc{border-right:0;margin-right:0;padding-right:16px}
+  .reels{grid-template-columns:1fr 1fr}
+  .sites,.kit{grid-template-columns:1fr}
+  .gallery{grid-auto-rows:64px}
+  .contact{padding:60px 28px}
+  section{padding:80px 0}
+  .wrap{padding:0 22px}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="in"><div class="bar">
+  <a href="#top" class="wordmark" id="wm"></a>
+  <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#reels">Reels</a></li>
+    <li><a href="#work">Brands</a></li>
+    <li><a href="#web">Websites</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+  <a href="#contact" class="btn">Let's talk</a>
+</div></div></nav>
+
+<header class="wrap hero" id="top">
+  <div>
+    <span class="avail rv"><span class="dot"></span>Available for social media roles in Cyprus</span>
+    <h1 class="rv">Content that gives every brand <em>its own flavour.</em></h1>
+    <p class="lead rv">I'm <b id="heroName"></b>, a social media manager and content creator. I plan, shoot, edit and post content for many brands at once, and each one keeps its own look and voice.</p>
+    <div class="ctas rv">
+      <a href="#reels" class="btn">Watch my Reels</a>
+      <a href="#work" class="btn line">Selected brands</a>
+    </div>
+  </div>
+  <div class="hero-r rv">
+    <div class="portrait">
+      <div class="mono"><span id="mono">ca</span></div>
+      <img src="assets/img/me.jpg" alt="Portrait" style="position:relative" onerror="this.remove()">
+    </div>
+    <div class="chip a"><b id="brandCount">6</b>brands with their<br>own identity</div>
+    <div class="chip b"><b>Shoot → Post</b>planned, shot, edited<br>and published by me</div>
+  </div>
+</header>
+
+<div class="marquee"><div class="track" id="marq"></div></div>
+
+<section id="services"><div class="wrap">
+  <div class="head">
+    <div class="rv"><div class="label">What I do</div><h2>From the plan <em>to the post.</em></h2></div>
+    <p class="rv">One person for the whole job: strategy, shooting, editing, publishing and reporting.</p>
+  </div>
+  <div class="services">
+    <div class="svc rv"><div class="n">01</div><h3>Strategy &amp; calendar</h3><p>A monthly plan for each brand, built around launches, seasonal drops and promotions, with a clear visual and tone-of-voice guide.</p></div>
+    <div class="svc rv"><div class="n">02</div><h3>Photography</h3><p>Product, lifestyle and editorial shoots with styling, props and natural light. I also direct shoots with a model.</p></div>
+    <div class="svc rv"><div class="n">03</div><h3>Reels &amp; short-form</h3><p>Hook-first Reels and TikToks: process shots, reveals, behind the scenes and trends, edited with captions and music.</p></div>
+    <div class="svc rv"><div class="n">04</div><h3>Community &amp; web</h3><p>Captions in English and Greek, DMs and orders, collaborations, plus the brand's website and visual identity.</p></div>
+  </div>
+</div></section>
+
+<section id="reels" style="padding-top:20px"><div class="wrap">
+  <div class="head">
+    <div class="rv"><div class="label">Short-form video</div><h2>Reels, shot &amp; <em>edited by me.</em></h2></div>
+    <p class="rv">Tap any video to play it. Each one is styled to match its brand.</p>
+  </div>
+  <div class="reels" id="reelGrid"></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="head">
+    <div class="rv"><div class="label">Selected brands</div><h2>Brands I run &amp; <em>create for.</em></h2></div>
+    <p class="rv">Jewelry, 3D-printed products, gift boxes, beauty, an agency and a university lab. Each has its own palette, tone and type of content.</p>
+  </div>
+  <div id="cases"></div>
+</div></section>
+
+<section id="web" style="padding-top:20px"><div class="wrap">
+  <div class="head">
+    <div class="rv"><div class="label">Web design</div><h2>Websites I <em>designed &amp; built.</em></h2></div>
+    <p class="rv">I also build the sites, so a menu page, a launch landing page or an ordering link can go live the same day.</p>
+  </div>
+  <div class="sites" id="siteGrid"></div>
+</div></section>
+
+<section id="toolkit" style="padding-top:20px"><div class="wrap">
+  <div class="head"><div class="rv"><div class="label">Toolkit</div><h2>Platforms &amp; <em>tools.</em></h2></div></div>
+  <div class="kit">
+    <div class="box rv"><h4>Platforms</h4><div class="tags" id="kitPlatforms"></div></div>
+    <div class="box rv"><h4>Create</h4><div class="tags" id="kitCreate"></div></div>
+    <div class="box rv"><h4>Build</h4><div class="tags" id="kitBuild"></div></div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+  <div class="rv"><div class="label">About</div><h2>Hi, I'm <em id="firstName"></em>.</h2></div>
+  <div class="rv">
+    <p class="big">I don't just schedule posts. I <em>build brands</em> from the first photo to the first order.</p>
+    <p>I'm based in Cyprus. I run my own small brands, from stainless steel jewelry to 3D-printed products and gift boxes. Through my agency, Brand Waves, I create content, logos and websites for clients.</p>
+    <p>Growing my own pages taught me what works: content that stops the scroll, a feed that stays consistent, and posts that turn into orders.</p>
+    <div class="facts" id="facts"></div>
+  </div>
+</div></section>
+
+<section id="contact" style="padding-top:20px"><div class="wrap">
+  <div class="contact rv">
+    <div class="label" style="color:rgba(246,241,234,.5)">Contact</div>
+    <h2>Let's make your brand <em>delicious.</em></h2>
+    <p>I'm open to social media and content roles in Cyprus, especially with food, hospitality and lifestyle brands.</p>
+    <div class="ctas">
+      <a class="btn" id="mailBtn" href="#">Email me</a>
+      <a class="btn line" id="igBtn" href="#" target="_blank" rel="noopener">Instagram ↗</a>
+    </div>
+  </div>
+  <footer><span id="copy"></span><a href="#top" style="text-decoration:none">Back to top ↑</a></footer>
+</div></section>
+
+<script>
+/* ==========================================================
+   EDIT HERE: all the text and media of the site.
+   Portrait:  assets/img/me.jpg
+   Photos:    assets/img/<brand id>/1.jpg, 2.jpg …
+   Reels:     assets/reels/<file>.mp4  + cover <file>.jpg
+   Websites:  assets/img/web/<id>.jpg
+   ========================================================== */
+const PROFILE = {
+  name: "Christiana Andreou",
+  email: "brand1waves@gmail.com",
+  instagram: "https://instagram.com/christianandreou",
+  facts: [["Based in","Cyprus"],["Languages","Greek · English"],["Gear","Own camera & lighting"],["Availability","Part-time · on-site shoots"]],
+  platforms: ["Instagram","Facebook","TikTok","LinkedIn","X"],
+  create: ["Product photography","Editorial shoots","Reels & short-form","Canva","Captions EN / GR","Brand identity & logos"],
+  build: ["Websites","WordPress","GitHub Pages","E-commerce","3D product design"]
+};
+
+const REELS = [
+  { file:"layerhome-keychains",   title:"Personalised name keychains", brand:"LAYER HOME", color:"#2f6f5e" },
+  { file:"boucles-3-hairstyles",  title:"3 curly hairstyles",          brand:"Boucles Project", color:"#b0703a" },
+  { file:"zirconzone-shoot",      title:"Behind the jewelry shoot",    brand:"ZirconZone", color:"#c95a84" },
+  { file:"layerhome-cake-toppers",title:"Custom cake toppers",         brand:"LAYER HOME", color:"#3c6b8a" },
+];
+
+const BRANDS = [
+  { id:"zirconzone", name:"ZirconZone", color:"#c95a84",
+    role:"Founder · Content · Photography",
+    desc:"A stainless steel jewelry brand built around “It's all about shine and sparkle.” I run everything: shoots, feed, packaging and website.",
+    did:["Editorial photoshoot with a model","Feed art direction: natural greenery, soft grey and white","Separate visual line for the men's collection","Packaging, thank-you and seasonal wish cards"],
+    tags:["Instagram","Photography","Styling","Packaging"],
+    pal:["#c95a84","#8a8f94","#ffffff","#3c5a3a"],
+    links:[["Instagram","https://instagram.com/zirconzone"],["Website","https://christianaandreou.github.io/zirconzone"]],
+    images:5 },
+  { id:"layerhome", name:"LAYER HOME", color:"#2f6f5e",
+    role:"Founder · Reels · Product content",
+    desc:"Personalised 3D-printed products. The content is faceless and process-led: hands, machines and the satisfying final reveal.",
+    did:["Faceless short-form Reels made for the algorithm","Seasonal drops such as the Halloween keychains","Made-to-order custom cake toppers","Online shop at layerhome3d.com"],
+    tags:["Reels","TikTok","Product video","E-commerce"],
+    pal:["#2f6f5e","#f2efe8","#1a1714"],
+    links:[["Instagram","https://instagram.com/layerhome_3d"],["Shop","https://layerhome3d.com"]],
+    images:5 },
+  { id:"boucles", name:"Boucles Project", color:"#b0703a",
+    role:"Client collaboration · Video",
+    desc:"A curly-hair care retailer. I made a short video that shows three hairstyles built around their products.",
+    did:["Concept and shot list for three looks","Filming and a fast short-form edit"],
+    tags:["Collab","Beauty","Reels"],
+    pal:["#b0703a","#f3e3d3"],
+    links:[["Instagram","https://instagram.com/bouclesproject"]],
+    images:3 },
+  { id:"loukouminto", name:"Loukouminto Corner", color:"#d24b80",
+    role:"Founder · Brand identity · Content",
+    desc:"Gift boxes with sweets, wines and 3D-printed keepsakes. I gave the brand a new, modern identity.",
+    did:["Logo redesign: gift-box mark in pink on dark","Gift-box and product photography"],
+    tags:["Branding","Food & wine gifts","Photography"],
+    pal:["#d24b80","#1b1420"],
+    links:[["Instagram","https://instagram.com/loukouminto.corner"]],
+    images:3 },
+  { id:"brandwaves", name:"Brand Waves", color:"#004aad",
+    role:"Founder · Digital marketing studio",
+    desc:"My studio for social media, design and websites for small businesses in Cyprus.",
+    did:["Instagram carousel system (1080×1350, bold titles, blue and white pages)","Logo and Facebook cover for Home Maintenance Cyprus","Custom wish cards for small brands"],
+    tags:["Studio","Canva","Logos","Carousels"],
+    pal:["#004aad","#000000","#ffffff"],
+    links:[["Instagram","https://instagram.com/brand1waves"]],
+    images:3 },
+  { id:"sptcut", name:"SPT@CUT Lab", color:"#4a4a6a",
+    role:"Social launch · LinkedIn & X",
+    desc:"I launched the LinkedIn and X presence of a university research lab, with launch posts written from the lab's own research.",
+    did:["Account setup and profile branding","First posts written from the lab's research"],
+    tags:["LinkedIn","X","Academic / B2B"],
+    pal:["#4a4a6a","#e8e8ef"],
+    links:[["Lab","https://spt.cut.ac.cy"]],
+    images:1 },
+];
+
+const WEBSITES = [
+  { id:"zirconzone", name:"ZirconZone", url:"https://christianaandreou.github.io/zirconzone", color:"#c95a84",
+    desc:"Jewelry catalogue for my own brand, with collections, a shipping announcement bar and ordering by DM." },
+  { id:"xdmarcoms", name:"XDMarComs · CUT", url:"https://xdmarcoms.github.io/", color:"#1f3b6e",
+    desc:"Website for the MSc in Experiential & Digital Marketing Communications at Cyprus University of Technology." },
+  { id:"chronospace", name:"ChronoSpace Ltd", url:"https://chronospaceltd.com/", color:"#14243a",
+    desc:"A corporate WordPress website for a space-health and chrono-exposomics company, with custom design throughout." },
+];
+
+/* ================= render: no need to edit below ================= */
+const $ = s => document.querySelector(s);
+const INITIALS = PROFILE.name.split(" ").map(w=>w[0]).join("").toLowerCase();
+const first = PROFILE.name.split(" ")[0];
+$("#wm").innerHTML = PROFILE.name.replace(" ", " <em>") + "</em>";
+$("#heroName").textContent = PROFILE.name;
+$("#mono").textContent = INITIALS;
+$("#firstName").textContent = first;
+$("#brandCount").textContent = BRANDS.length;
+$("#mailBtn").href = "mailto:" + PROFILE.email;
+$("#igBtn").href = PROFILE.instagram;
+$("#copy").textContent = "© " + new Date().getFullYear() + " " + PROFILE.name + " · Cyprus";
+const chips = a => a.map(t=>`<span class="tag">${t}</span>`).join("");
+$("#kitPlatforms").innerHTML = chips(PROFILE.platforms);
+$("#kitCreate").innerHTML = chips(PROFILE.create);
+$("#kitBuild").innerHTML = chips(PROFILE.build);
+$("#facts").innerHTML = PROFILE.facts.map(([k,v])=>`<div><b>${k}</b>${v}</div>`).join("");
+const names = BRANDS.map(b=>`<span>${b.name}</span>`).join("");
+$("#marq").innerHTML = names + names + names + names;
+
+const ph = (txt,color) => `<div class="ph" style="--b:${color}"><span>${txt}</span></div>`;
+window.fail = (el,txt,color) => { el.outerHTML = ph(txt,color); };
+
+$("#reelGrid").innerHTML = REELS.map(r => `
+  <div class="reel rv">
+    <div class="screen">
+      <video src="assets/reels/${r.file}.mp4" poster="assets/reels/${r.file}.jpg" playsinline loop preload="metadata"></video>
+      <span class="tagb">${r.brand}</span><div class="play"></div>
+    </div>
+    <div class="cap"><b>${r.title}</b><span>${r.brand}</span></div>
+  </div>`).join("");
+document.querySelectorAll(".reel video").forEach((v,i) => {
+  v.addEventListener("error", () => { v.outerHTML = ph(REELS[i].title, REELS[i].color); }, {once:true});
+  v.addEventListener("click", () => {
+    const card = v.closest(".reel");
+    document.querySelectorAll(".reel video").forEach(o => { if(o!==v){ o.pause(); o.closest(".reel").classList.remove("playing"); }});
+    if (v.paused){ v.play(); card.classList.add("playing"); } else { v.pause(); card.classList.remove("playing"); }
+  });
+});
+
+$("#cases").innerHTML = BRANDS.map((b,i) => {
+  const n = Math.max(b.images,1);
+  const figs = Array.from({length:n},(_,k)=>`<figure${n===1?' style="grid-column:span 6;grid-row:span 4"':''}><img loading="lazy" src="assets/img/${b.id}/${k+1}.jpg" alt="${b.name} — ${k+1}" onerror="fail(this,'${b.name.replace(/'/g,"")}','${b.color}')"></figure>`).join("");
+  return `<article class="case rv" style="--b:${b.color}">
+    <div>
+      <div class="top"><span class="idx">${String(i+1).padStart(2,"0")}</span><span class="role">${b.role}</span></div>
+      <h3>${b.name}</h3>
+      <p class="desc">${b.desc}</p>
+      <ul class="did">${b.did.map(d=>`<li>${d}</li>`).join("")}</ul>
+      <div class="tags">${chips(b.tags)}</div>
+      <div class="meta">
+        <div class="pal">${b.pal.map(c=>`<i style="background:${c}"></i>`).join("")}</div>
+        <div class="links">${b.links.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${t} ↗</a>`).join("")}</div>
+      </div>
+    </div>
+    <div class="gallery">${figs}</div>
+  </article>`;
+}).join("");
+
+$("#siteGrid").innerHTML = WEBSITES.map(s => `
+  <a class="site rv" href="${s.url}" target="_blank" rel="noopener">
+    <div class="frame">
+      <div class="chrome"><i></i><i></i><i></i><u>${s.url.replace(/^https?:\/\//,"").replace(/\/$/,"")}</u></div>
+      <div class="shot"><img loading="lazy" src="assets/img/web/${s.id}.jpg" alt="${s.name} website" onerror="fail(this,'${s.name}','${s.color}')"></div>
+    </div>
+    <h4>${s.name}</h4><p>${s.desc}</p>
+  </a>`).join("");
+
+const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target);} }), {threshold:.1, rootMargin:"0px 0px -40px 0px"});
+document.querySelectorAll(".rv").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
