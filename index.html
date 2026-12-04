@@ -49,7 +49,7 @@ h1{font-size:clamp(48px,8vw,104px);font-weight:700;letter-spacing:-.045em;line-h
 .role{font-size:clamp(20px,2.4vw,28px);font-weight:500;color:var(--grey);letter-spacing:-.02em}
 .role b{color:var(--black);font-weight:600}
 .hero .ctas{display:flex;gap:10px;margin-top:36px;flex-wrap:wrap}
-.index{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:1px solid var(--black)}
+.index{display:grid;grid-template-columns:repeat(5,1fr);margin-top:80px;border-top:1px solid var(--black)}
 .index a{padding:18px 18px 4px 0;display:block;border-right:1px solid var(--line);margin-right:18px;transition:color .2s}
 .index a:last-child{border-right:0}
 .index a span{display:block;font-size:12px;font-weight:600;color:var(--grey2);margin-bottom:6px}
@@ -129,7 +129,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
   .wrap{padding:0 20px}
   .hero{padding:70px 0 60px}
   .index{grid-template-columns:1fr 1fr}
-  .index a:nth-child(2){border-right:0}
+  .index a:nth-child(2n){border-right:0}
   .sh,.contact{grid-template-columns:1fr}
   .sh p{justify-self:start}
   .masonry{columns:2;column-gap:10px}.masonry figure{margin-bottom:10px}
@@ -146,6 +146,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
   <a href="#top" class="brand"><i>CA</i><span id="navName"></span></a>
   <ul>
     <li><a href="#neura">Neura Energy</a></li>
+    <li><a href="#brandwaves">Brand Waves</a></li>
     <li><a href="#boucles">Boucles Project</a></li>
     <li><a href="#prozis">Prozis</a></li>
     <li><a href="#websites">Websites</a></li>
@@ -163,9 +164,10 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
   </div>
   <div class="index rv">
     <a href="#neura"><span>01</span><b>Neura Energy</b></a>
-    <a href="#boucles"><span>02</span><b>Boucles Project</b></a>
-    <a href="#prozis"><span>03</span><b>Prozis</b></a>
-    <a href="#websites"><span>04</span><b>Websites</b></a>
+    <a href="#brandwaves"><span>02</span><b>Brand Waves</b></a>
+    <a href="#boucles"><span>03</span><b>Boucles Project</b></a>
+    <a href="#prozis"><span>04</span><b>Prozis</b></a>
+    <a href="#websites"><span>05</span><b>Websites</b></a>
   </div>
 </div></header>
 
@@ -181,10 +183,22 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
   <div class="masonry" id="neuraGrid"></div>
 </div></section>
 
+<section id="brandwaves"><div class="wrap">
+  <div class="sh">
+    <div class="rv">
+      <div class="num">02 · Content creation</div>
+      <h2>Brand Waves</h2>
+      <div class="meta"><span class="pill">Content creation</span><span class="pill">Graphic design</span><span class="pill">Instagram posts</span><span class="pill">Digital marketing agency</span></div>
+    </div>
+    <p class="rv">Posts I designed for Brand Waves, my digital marketing agency, covering its services, web design, product photography and social media management.</p>
+  </div>
+  <div class="masonry" id="bwGrid"></div>
+</div></section>
+
 <section id="boucles"><div class="wrap">
   <div class="sh">
     <div class="rv">
-      <div class="num">02 · PR collaboration</div>
+      <div class="num">03 · PR collaboration</div>
       <h2>Boucles Project</h2>
       <div class="meta"><span class="pill">Video</span><span class="pill">Reels</span><span class="pill">Beauty · Curly hair</span></div>
     </div>
@@ -196,7 +210,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
 <section id="prozis"><div class="wrap">
   <div class="sh">
     <div class="rv">
-      <div class="num">03 · PR collaboration</div>
+      <div class="num">04 · PR collaboration</div>
       <h2>Prozis</h2>
       <div class="meta"><span class="pill">Photography</span><span class="pill">Product content</span></div>
     </div>
@@ -208,7 +222,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
 <section id="websites"><div class="wrap">
   <div class="sh">
     <div class="rv">
-      <div class="num">04 · Web design</div>
+      <div class="num">05 · Web design</div>
       <h2>Websites</h2>
       <div class="meta"><span class="pill">Design</span><span class="pill">Development</span><span class="pill">WordPress</span></div>
     </div>
@@ -251,6 +265,7 @@ const PROFILE = {
 };
 
 const NEURA_COUNT = 19;
+const BRANDWAVES_COUNT = 7;   /* assets/img/brandwaves/01.jpg … */
 
 /* Example: { file:"boucles-1.mp4", title:"3 curly hairstyles" } */
 const BOUCLES_VIDEOS = [];
@@ -281,6 +296,10 @@ const lbSets = {};
 const neura = Array.from({length:NEURA_COUNT},(_,i)=>`assets/img/neura/${String(i+1).padStart(2,"0")}.jpg`);
 lbSets.neura = neura;
 $("#neuraGrid").innerHTML = neura.map((src,i)=>`<figure class="rv" data-set="neura" data-i="${i}"><img loading="lazy" src="${src}" alt="Neura Energy social media post ${i+1}"></figure>`).join("");
+
+const bw = Array.from({length:BRANDWAVES_COUNT},(_,i)=>`assets/img/brandwaves/${String(i+1).padStart(2,"0")}.jpg`);
+lbSets.brandwaves = bw;
+$("#bwGrid").innerHTML = bw.map((src,i)=>`<figure class="rv" data-set="brandwaves" data-i="${i}"><img loading="lazy" src="${src}" alt="Brand Waves post ${i+1}"></figure>`).join("");
 
 const empty = (t,s) => `<div class="empty rv"><b>${t}</b>${s}</div>`;
 
