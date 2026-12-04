@@ -53,6 +53,8 @@ nav ul a:hover{color:var(--black)}
 .dd:hover .drop,.dd.open .drop{display:flex}
 .drop a{padding:9px 12px;border-radius:8px;font-size:14px;color:var(--black);font-weight:500}
 .drop a:hover{background:var(--blue-soft);color:var(--blue)}
+.dd:last-child .drop{left:auto;right:0}
+.site:target{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-soft)}
 /* hero groups */
 .groups{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:80px;border-top:1px solid var(--black)}
 .grp{padding:20px 24px 0 0;border-right:1px solid var(--line);margin-right:24px;display:flex;flex-direction:column;gap:2px}
@@ -200,7 +202,13 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
         <a href="#prozis">Prozis</a>
       </div>
     </li>
-    <li><a href="#websites" class="top">Websites</a></li>
+    <li class="dd"><button type="button">Websites <span class="car">▾</span></button>
+      <div class="drop">
+        <a href="#site-zirconzone">ZirconZone</a>
+        <a href="#site-xdmarcoms">XDMarComs · CUT</a>
+        <a href="#site-chronospace">ChronoSpace Ltd</a>
+      </div>
+    </li>
   </ul>
   <a href="#contact" class="btn">Contact</a>
 </div></nav>
@@ -224,7 +232,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
     </div>
     <div class="grp">
       <div class="gt"><span>03</span>Websites</div>
-      <a href="#websites">ZirconZone</a><a href="#websites">XDMarComs · CUT</a><a href="#websites">ChronoSpace Ltd</a>
+      <a href="#site-zirconzone">ZirconZone</a><a href="#site-xdmarcoms">XDMarComs · CUT</a><a href="#site-chronospace">ChronoSpace Ltd</a>
     </div>
   </div>
 </div></header>
@@ -377,11 +385,11 @@ const BOUCLES_VIDEOS = [];
 const PROZIS_PHOTOS = [];
 
 const WEBSITES = [
-  { name:"ZirconZone", type:"E-commerce catalogue", url:"https://christianaandreou.github.io/zirconzone",
+  { id:"zirconzone", name:"ZirconZone", type:"E-commerce catalogue", url:"https://christianaandreou.github.io/zirconzone",
     desc:"Online catalogue for a stainless steel jewelry brand." },
-  { name:"XDMarComs · CUT", type:"University programme website", url:"https://xdmarcoms.github.io/",
+  { id:"xdmarcoms", name:"XDMarComs · CUT", type:"University programme website", url:"https://xdmarcoms.github.io/",
     desc:"Website for the MSc in Experiential & Digital Marketing Communications at Cyprus University of Technology." },
-  { name:"ChronoSpace Ltd", type:"Corporate website · WordPress", url:"https://chronospaceltd.com/",
+  { id:"chronospace", name:"ChronoSpace Ltd", type:"Corporate website · WordPress", url:"https://chronospaceltd.com/",
     desc:"Corporate website for a chrono-exposomics and space-health company." },
 ];
 
@@ -429,7 +437,7 @@ $("#prozisGrid").innerHTML = PROZIS_PHOTOS.length
 
 $("#siteGrid").innerHTML = WEBSITES.map(s=>{
   const host = s.url.replace(/^https?:\/\//,"").replace(/\/$/,"");
-  return `<a class="site rv" href="${s.url}" target="_blank" rel="noopener">
+  return `<a class="site rv" id="site-${s.id}" href="${s.url}" target="_blank" rel="noopener">
     <div class="bar"><i></i><i></i><i></i><u>${host}</u></div>
     <div class="shot"><div class="fb">${s.name}</div><img loading="lazy" style="position:relative" src="https://s.wordpress.com/mshots/v1/${encodeURIComponent(s.url)}?w=1200&h=750" alt="${s.name} website" onerror="this.remove()"></div>
     <div class="info"><h3>${s.name}</h3><div class="type">${s.type}</div><p>${s.desc}</p></div>
