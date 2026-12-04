@@ -785,8 +785,8 @@ if (!GAL.prozis.files.length) { $('#prozis')?.remove(); $$('a[href="#prozis"]').
 $$(".ctrl[data-for]").forEach(c=>{
   const key=c.dataset.for, rail=$(`.rail[data-gal="${key}"],.rail[data-vid="${key}"]`); if(!rail) return;
   const total = rail.children.length;
-  c.innerHTML = `<span class="count"><b>01</b> / ${n2(total)}</span><button class="arr" aria-label="Previous">${ICON_L}</button><button class="arr" aria-label="Next">${ICON_R}</button>`;
-  const [pb,nb] = c.querySelectorAll(".arr"), cnt=c.querySelector(".count b"), bar=$(`.prog[data-for="${key}"] i`);
+  c.innerHTML = `<button class="arr" aria-label="Previous">${ICON_L}</button><button class="arr" aria-label="Next">${ICON_R}</button>`;
+  const [pb,nb] = c.querySelectorAll(".arr"), cnt=null, bar=$(`.prog[data-for="${key}"] i`);
   const step = d => rail.scrollBy({left:d*rail.clientWidth*.7,behavior:"smooth"});
   pb.onclick=()=>step(-1); nb.onclick=()=>step(1);
   const upd=()=>{
@@ -795,7 +795,7 @@ $$(".ctrl[data-for]").forEach(c=>{
     if(bar){ const w=Math.max(rail.clientWidth/rail.scrollWidth,.08); bar.style.width=(w*100)+"%"; bar.style.transform=`translateX(${p*(1/w-1)*100}%)`; }
     const kids=[...rail.children], base=kids[0]?kids[0].offsetLeft:0; let idx=0;
     kids.forEach((k,i)=>{ if(k.offsetLeft-base<=rail.scrollLeft+8) idx=i; });
-    if(p>.995) idx=kids.length-1; cnt.textContent=n2(idx+1);
+    if(p>.995) idx=kids.length-1; if(cnt) cnt.textContent=n2(idx+1);
   };
   rail.addEventListener("scroll",upd,{passive:true}); addEventListener("resize",upd); setTimeout(upd,300); upd();
 });
