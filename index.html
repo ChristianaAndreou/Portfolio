@@ -212,6 +212,30 @@ h1 span{color:var(--blue)}
 .certs b{display:block;font-size:14px;font-weight:600;line-height:1.35}
 .certs span{display:block;font-size:12.5px;color:var(--grey);margin-top:2px}
 
+.ab-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.lst{list-style:none}
+.lst li{padding:11px 0;border-top:1px solid var(--soft2)}
+.lst li:first-child{border-top:0;padding-top:0}
+.lst b{display:block;font-size:14.5px;font-weight:600;line-height:1.4}
+.lst span{display:block;font-size:13px;color:var(--grey);margin-top:2px}
+.skg{margin-bottom:14px}
+.skg h5{font-size:13px;font-weight:600;color:var(--ink2);margin-bottom:8px}
+.skg div{display:flex;flex-wrap:wrap;gap:6px}
+.sk{font-size:13px;font-weight:500;padding:6px 11px;border-radius:999px;background:var(--black);color:#fff}
+.sk.ad{background:#fff;color:var(--ink2);border:1px solid var(--line)}
+.legend{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--grey);margin-top:4px}
+.legend i{width:10px;height:10px;border-radius:50%;background:var(--black);display:inline-block}
+.legend i.ad{background:#fff;border:1px solid var(--grey2);margin-left:10px}
+.sem{margin-top:16px;border-radius:var(--r);background:var(--soft);padding:0 26px}
+.sem summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:22px 0;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.sem summary::-webkit-details-marker{display:none}
+.sem summary em{font-style:normal;font-family:var(--disp);font-size:14px;letter-spacing:0;color:var(--black);display:flex;align-items:center;gap:10px}
+.sem summary em:after{content:"+";font-size:22px;font-weight:400;transition:transform .2s}
+.sem[open] summary em:after{transform:rotate(45deg)}
+.sem ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 30px;padding-bottom:22px}
+.sem li{padding:10px 0;border-top:1px solid var(--soft2);font-size:13px;color:var(--grey)}
+.sem li b{display:block;font-size:14px;color:var(--black);font-weight:600}
+@media (max-width:1000px){.ab-row,.sem ul{grid-template-columns:1fr}.sem{padding:0 20px}}
 /* ---------- contact ---------- */
 .contact{background:var(--black);color:#fff;border-radius:32px;padding:90px 64px;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:end;position:relative;overflow:hidden}
 .contact:after{content:"";position:absolute;width:600px;height:600px;left:-200px;bottom:-350px;background:radial-gradient(circle,rgba(31,78,232,.5),transparent 65%)}
@@ -489,59 +513,91 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
       <h2>Communication &amp; digital marketing, <span class="bl">from strategy to content.</span></h2>
     </div>
     <div class="rv ab-text">
-      <p>I hold an MSc in Experiential &amp; Digital Marketing Communications and a BSc in Communication &amp; Internet Studies from Cyprus University of Technology.</p>
-      <p>I create content, manage social media and build websites for brands. My research on AI and social media received a Best Paper Award at SMAP 2025.</p>
+      <p>I hold an MSc in Experiential &amp; Digital Marketing Communications and a BA in Communication &amp; Internet Studies from Cyprus University of Technology.</p>
+      <p>I combine creative work (content, design, photography and websites) with research and data skills. My research on AI and social media received a Best Paper Award at SMAP 2025.</p>
     </div>
   </div>
 
   <div class="ab-grid">
     <div class="rv">
       <h3 class="ab-h">Experience</h3>
-      <div class="tl">
-        <div class="ti"><div class="td">Jul 2026 – Aug 2026</div><div><b>Business Development &amp; Marketing Specialist</b><span>Neura Energy · Internship via the Research and Innovation Foundation (RIF)</span><p>Content creation and social media management, marketing and business development strategies, market and competitor research, partner and client outreach.</p></div></div>
-        <div class="ti"><div class="td">Jul 2021 – Sep 2023</div><div><b>Associate Researcher</b><span>Cyprus University of Technology</span><p>Also Teaching Assistant at the Department of Public Communication (Sep 2021 – May 2023), for Collective Intelligence, Digital Research: Internet &amp; Social Media and Statistics, and Special Research Associate at the Learning Enhancement and Development Network (Oct – Nov 2022).</p></div></div>
-        <div class="ti"><div class="td">Jun 2020 – Jul 2020</div><div><b>Student Intern, Applied Communication / Marketing</b><span>House of Brands</span><p>Web development and design, social media management, a digital marketing and communication plan, and data analysis and reporting for ad campaigns.</p></div></div>
-      </div>
-      <div class="ab-cards" style="margin-top:28px">
-      <div class="card rv">
-        <h3 class="ab-h">Certificates</h3>
-        <ul class="certs">
-          <li><b>AI-900 Microsoft Azure AI Fundamentals</b><span>New Horizons · 2022</span></li>
-          <li><b>DP-900 Microsoft Azure Data Fundamentals</b><span>New Horizons · 2022</span></li>
-          <li><b>MS-900 Microsoft 365 Fundamentals</b><span>New Horizons · 2022</span></li>
-          <li><b>Python Fundamentals for Beginners</b><span>Great Learning Academy · 2023</span></li>
-          <li><b>Regular Expressions in Python</b><span>Coursera · 2023</span></li>
-          <li><b>European Computer Driving Licence (ECDL)</b><span>Cyprus Computer Societies</span></li>
-          <li><b>Soft Skills (Οριζόντιες Δεξιότητες)</b><span>Europass · 2024</span></li>
-          <li><b>Book-keeping and Accounts, Levels 1 &amp; 2</b><span>London Chamber of Commerce and Industry</span></li>
-          <li><b>Summer School “From zero to PHinisheD”</b><span>Learning Enhancement and Development Network, CUT · 2022</span></li>
-        </ul>
-      </div>
-      </div>
+      <div class="tl"><div class="ti"><div class="td">Jul 2026 – Aug 2026</div><div><b>Business Development &amp; Marketing Specialist</b><span>Neura Energy · Internship via the Research and Innovation Foundation (RIF)</span><p>Content creation and social media management, marketing and business development strategies, market and competitor research, partner and client outreach.</p></div></div><div class="ti"><div class="td">Sep 2025 – Oct 2025</div><div><b>Web Developer · Student Project</b><span>MSc Experiential &amp; Digital Marketing Communications, CUT</span><p>Designed and built the website of the Master's programme (xdmarcoms.github.io).</p></div></div><div class="ti"><div class="td">Dec 2022 – Jun 2023</div><div><b>Research Associate</b><span>European Research Programme EurOM012 · Cyprus University of Technology</span><p>Transparency study on the ownership status of the media in Cyprus.</p></div></div><div class="ti"><div class="td">Oct 2022 – Nov 2022</div><div><b>Special Research Associate</b><span>Cyprus University of Technology</span><p>Coded a large dataset from EU websites and social media on multilingualism in the EU. Also organised and promoted educational material for the Learning Enhancement and Development Network.</p></div></div><div class="ti"><div class="td">Sep 2021 – May 2023</div><div><b>Teaching Assistant</b><span>Department of Public Communication · Cyprus University of Technology</span><p>Statistics for Social Sciences (CIS 164), Internet-Based Research Methodologies (CIS 305), Collective Intelligence (CIS 473).</p></div></div><div class="ti"><div class="td">Jul 2021 – Aug 2022</div><div><b>Research Associate</b><span>European Research Programme EUt+ · Cyprus University of Technology</span><p>WP4: Knowledge-creating teams to structure and engage EUt+ Research and Development.</p></div></div><div class="ti"><div class="td">Jun 2020 – Jul 2020</div><div><b>Applied Communication / Marketing Intern</b><span>House of Brands Limited, Limassol</span><p>Web development and design, social media management, a digital marketing and communication plan, and data analysis and reporting for ad campaigns.</p></div></div></div>
     </div>
-
     <div class="ab-cards">
       <div class="card rv">
         <h3 class="ab-h">Education</h3>
         <div class="it"><b>MSc Experiential &amp; Digital Marketing Communications</b><span>Cyprus University of Technology · 2024 – 2026 · Grade 7.9</span><p>Thesis: Bias by Design in Large Language Model-Based Review Annotation.</p></div>
-        <div class="it"><b>BSc Communication &amp; Internet Studies</b><span>Cyprus University of Technology · 2017 – 2021</span><p>Thesis: The perceived transparency of advertisements on social media.</p></div>
+        <div class="it"><b>BA Communication &amp; Internet Studies</b><span>Cyprus University of Technology · 2017 – 2021 · GPA 8.43 / 10</span><p>Thesis: The perceived transparency of advertisements on social media.</p></div>
       </div>
       <div class="card rv">
-        <h3 class="ab-h">Awards</h3>
-        <div class="it"><b>Best Paper Award, SMAP 2025</b><span>20th International Workshop on Semantic and Social Media Adaptation &amp; Personalization · Dec 2025</span></div>
-        <div class="it"><b>Photography Honourable Mention, “Our Sea”: Golden Hour</b><span>Youth Makerspace Larnaka &amp; Cyprus Youth Organization · 2021</span></div>
+        <h3 class="ab-h">Skills</h3>
+        <div class="skg"><h5>Design &amp; content</h5><div><span class="sk">Adobe Photoshop</span><span class="sk">Adobe Illustrator</span><span class="sk">Adobe XD</span><span class="sk ad">Adobe Premiere</span><span class="sk ad">Adobe Animate</span></div></div>
+        <div class="skg"><h5>Web</h5><div><span class="sk">CMS / WordPress</span><span class="sk">HTML</span><span class="sk">CSS</span></div></div>
+        <div class="skg"><h5>Data &amp; analytics</h5><div><span class="sk">Python</span><span class="sk">R</span><span class="sk">SPSS</span><span class="sk ad">SAS</span><span class="sk">Microsoft Office</span></div></div>
+        <p class="legend"><i></i>Excellent <i class="ad"></i>Adequate</p>
       </div>
       <div class="card rv">
-        <h3 class="ab-h">Volunteering</h3>
-        <div class="it"><b>Fashion Designer &amp; Model</b><span>Cyprus University of Technology · 1st Student Charity Fashion Show “Turn Trash Into Fashion”</span><p>Designed outfits from recycled materials and walked in the show to promote sustainable fashion. My upcycled dress was then exhibited at EcoForward Cyprus.</p></div>
-      </div>
-      <div class="card rv">
-        <h3 class="ab-h">Publications</h3>
-        <div class="it"><b>3 research publications</b><span>Including MDPI (2026) and SMAP 2025 (Best Paper Award), on bias in AI-based review annotation</span></div>
-      </div>
+        <h3 class="ab-h">Languages &amp; soft skills</h3>
+        <div class="it"><b>Greek</b><span>Native</span></div>
+        <div class="it"><b>English</b><span>Excellent · speaking, reading and writing</span></div>
+        <div class="it"><p>Communication, presentation and teaching · Project management &amp; organisation · Time management · Teamwork · Adaptability</p></div>
       </div>
     </div>
   </div>
+
+  <div class="ab-row">
+    <div class="card rv">
+      <h3 class="ab-h">Awards &amp; scholarships</h3>
+      <ul class="lst">
+        <li><b>Best Paper Award, SMAP 2025</b><span>20th International Workshop on Semantic and Social Media Adaptation &amp; Personalization</span></li>
+        <li><b>ENAVSMA Foundation Scholarship</b><span>2024 – 2025</span></li>
+        <li><b>Photography Honourable Mention, “Our Sea”: Golden Hour</b><span>Youth Makerspace Larnaka &amp; Cyprus Youth Organization · 2021</span></li>
+        <li><b>Partial Scholarship</b><span>Cyprus University of Technology · 2021</span></li>
+        <li><b>State Scholarship</b><span>Cyprus State Scholarship Institution · 2017 – 2020</span></li>
+        <li><b>Distinction Certificates for high academic achievement</b><span>Saint Nicholas High School (2016 – 2017), Neapolis High School (2012 – 2013)</span></li>
+      </ul>
+    </div>
+    <div class="card rv">
+      <h3 class="ab-h">Publications</h3>
+      <ul class="lst">
+        <li><b>Model-Contingent Polarity Bias in Large Language Model Annotation: Implications for Semantic Multimedia Personalization</b><span>MDPI · 2026</span></li>
+        <li><b>Bias in the Machine: Cross-Model Evaluation of ChatGPT-4 and Qwen in Hotel Booking Review Annotation</b><span>Voutsa, Tsapatsoulis, Tziouvas &amp; Andreou · SMAP 2025 · Best Paper Award</span></li>
+        <li><b>A Dataset of Hotel Reviews for Aspect-Based Sentiment Analysis and Topic Modeling</b><span>Andreou, Tsapatsoulis &amp; Anastasopoulou · SMAP 2023 · IEEE</span></li>
+      </ul>
+    </div>
+    <div class="card rv">
+      <h3 class="ab-h">Certificates</h3>
+      <ul class="lst">
+        <li><b>AI-900 Microsoft Azure AI Fundamentals</b><span>New Horizons · 2022</span></li>
+        <li><b>DP-900 Microsoft Azure Data Fundamentals</b><span>New Horizons · 2022</span></li>
+        <li><b>MS-900 Microsoft 365 Fundamentals</b><span>New Horizons · 2022</span></li>
+        <li><b>Regular Expressions in Python</b><span>Coursera · 2023</span></li>
+        <li><b>Python Fundamentals for Beginners</b><span>Great Learning Academy · 2023</span></li>
+        <li><b>Soft Skills (Οριζόντιες Δεξιότητες)</b><span>Europass / Cyprus Productivity Centre · 2024</span></li>
+        <li><b>IGCSE</b><span>Cambridge International Examinations · 2016</span></li>
+        <li><b>Book-keeping and Accounts, Levels 1 &amp; 2</b><span>LCCI · 2014, 2015</span></li>
+        <li><b>ECDL</b><span>Cyprus Computer Societies · 2013</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <details class="sem rv">
+    <summary><span>Seminars, conferences &amp; workshops</span><em>12</em></summary>
+    <ul>
+      <li><b>Reflect Festival 2025</b>Tech &amp; Entrepreneurship Festival · May 2025</li>
+      <li><b>Shaping the Wine Tourism Identity &amp; Image of Cyprus</b>XDMarComs@CUT / HAO-Dimitra · Mar 2025</li>
+      <li><b>Creating Accessible and Inclusive Spaces</b>Diversity Charter Cyprus · Nov 2024</li>
+      <li><b>Marketing Next 2024</b>Marketing conference · Oct 2024</li>
+      <li><b>Horizontal Skills (Soft Skills)</b>Cyprus Productivity Centre · Oct 2024</li>
+      <li><b>Cyprus Diaspora Forum 2024</b>May 2024</li>
+      <li><b>Public Relations: Basic Skills for Conferences and Network Meetings</b>LEAD Network (CUT) &amp; ELaRA (EUt+) · Oct 2022</li>
+      <li><b>From Zero to PHinisheD</b>Summer school for doctoral students · LEAD Network (CUT) &amp; ELaRA (EUt+) · Jul 2022</li>
+      <li><b>Re-imagined Realities: Design-Based Research for Consequential Learning</b>Cyprus University of Technology · Jan 2022</li>
+      <li><b>The Future of Integrated Marketing Communications</b>Cyprus University of Technology · Nov 2021</li>
+      <li><b>Communicating Antagonistic Nationalism</b>Cyprus University of Technology · Nov 2021</li>
+      <li><b>Intercultural Skills</b>Cyprus University of Technology · Feb 2021</li>
+    </ul>
+  </details>
 </div></section>
 
 
