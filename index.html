@@ -154,9 +154,8 @@ blockquote span{display:block;font-size:14px;font-weight:400;color:var(--grey);m
 .look-gal figure:first-child{grid-column:span 2}
 .look-gal img{height:100%;object-fit:cover;transition:transform .5s}
 .look-gal figure:hover img,.board figure:hover img{transform:scale(1.03)}
-.board{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;align-content:start}
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-content:start}
 .board figure{border-radius:10px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;aspect-ratio:1/1.414}
-.board figure:first-child{grid-column:span 2;grid-row:span 2}
 .board img{height:100%;object-fit:cover;transition:transform .5s}
 .credit{font-size:12.5px;color:var(--grey2);margin-top:8px}
 @media (max-width:900px){.look{grid-template-columns:1fr}.board{grid-template-columns:repeat(3,1fr)}}
@@ -550,7 +549,7 @@ $("#zzGrid").innerHTML = zz.map((src,i)=>`<figure class="rv${i===zz.length-1?' w
 
 lbSets.fire = Array.from({length:5},(_,i)=>`assets/img/fashion/fire-${i+1}.jpg`);
 $("#fireGrid").innerHTML = lbSets.fire.map((src,i)=>`<figure data-set="fire" data-i="${i}"><img loading="lazy" src="${src}" alt="Fire look on the runway ${i+1}"></figure>`).join("");
-lbSets.board = Array.from({length:5},(_,i)=>`assets/img/fashion/board-${i+1}.jpg`);
+lbSets.board = Array.from({length:6},(_,i)=>`assets/img/fashion/board-${i+1}.jpg`);
 $("#boardGrid").innerHTML = lbSets.board.map((src,i)=>`<figure data-set="board" data-i="${i}"><img loading="lazy" src="${src}" alt="Creative process board page ${i+1}"></figure>`).join("");
 
 const empty = (t,s) => `<div class="empty rv"><b>${t}</b>${s}</div>`;
