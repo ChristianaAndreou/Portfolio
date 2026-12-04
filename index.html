@@ -249,6 +249,22 @@ h1 span{color:var(--blue)}
 .ev p{font-size:13.5px;color:#9a9ea6;margin-top:6px;position:relative;z-index:1}
 @media (max-width:1100px){.evg{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.evg{grid-template-columns:1fr}}
+/* events section */
+.evlist{border-top:1px solid var(--black)}
+.evrow{display:grid;grid-template-columns:200px 1fr;gap:30px;padding:30px 0;border-bottom:1px solid var(--line);align-items:start}
+.evrow.has{grid-template-columns:200px 1fr 1.1fr}
+.evmeta{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.evdate{font-family:var(--disp);font-size:15px;font-weight:600;color:var(--grey)}
+.evrole{font-size:12px;font-weight:600;padding:5px 11px;border-radius:999px;background:var(--soft);color:var(--ink2)}
+.evrow.hl .evrole{background:var(--blue);color:#fff}
+.evbody h4{font-family:var(--disp);font-size:clamp(22px,2.4vw,30px);font-weight:700;letter-spacing:-.03em;line-height:1.15;margin-bottom:8px}
+.evbody p{color:var(--grey);font-size:15.5px;max-width:560px}
+.evpics{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:260px}
+.evpics figure{border-radius:14px;overflow:hidden;position:relative;cursor:zoom-in;margin:0;box-shadow:none}
+.evpics figure:first-child{grid-row:span 2}
+.evpics img{width:100%;height:100%;object-fit:cover}
+.evpics .more{position:absolute;inset:0;background:rgba(11,11,12,.55);color:#fff;display:grid;place-items:center;font-family:var(--disp);font-size:22px;font-weight:700}
+@media (max-width:1000px){.evrow,.evrow.has{grid-template-columns:1fr;gap:14px}.evmeta{flex-direction:row;align-items:center}}
 /* ---------- contact ---------- */
 .contact{background:var(--black);color:#fff;border-radius:32px;padding:90px 64px;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:end;position:relative;overflow:hidden}
 .contact:after{content:"";position:absolute;width:600px;height:600px;left:-200px;bottom:-350px;background:radial-gradient(circle,rgba(31,78,232,.5),transparent 65%)}
@@ -318,6 +334,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
     <li class="dd"><button type="button">Websites <span class="car"></span></button>
       <div class="drop"><a href="#site-zirconzone">ZirconZone</a><a href="#site-xdmarcoms">XDMarComs · CUT</a><a href="#site-chronospace">ChronoSpace Ltd</a></div></li>
     <li><a href="#fashion" class="top">Fashion Show</a></li>
+    <li><a href="#events" class="top">Events</a></li>
     <li><a href="#about" class="top">About</a></li>
   </ul>
   <a href="#contact" class="btn">Let's talk</a>
@@ -328,7 +345,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
   <h6>Content Creation</h6>
   <a href="#ugc">Food &amp; Drinks · UGC</a><a href="#zirconzone">ZirconZone</a><a href="#brandwaves">Brand Waves</a><a href="#neura">Neura Energy</a><a href="#araxe">Άραξε και Άκου</a><a href="#djshep">DJ Shep</a>
   <h6>PR</h6><a href="#boucles">Boucles Project</a><a href="#prozis">Prozis</a>
-  <h6>More</h6><a href="#websites">Websites</a><a href="#fashion">Fashion Show</a><a href="#about">About</a><a href="#contact">Contact</a>
+  <h6>More</h6><a href="#websites">Websites</a><a href="#fashion">Fashion Show</a><a href="#events">Events</a><a href="#about">About</a><a href="#contact">Contact</a>
 </div>
 
 <!-- HERO -->
@@ -514,9 +531,18 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
   <div class="wrap"><p class="credit">Runway photos: Lemesos newspaper (elemesos.com) and CUTingedge.</p></div>
 </section>
 
-<!-- PART 05 -->
+<!-- PART 05 EVENTS -->
 <div class="part"><div class="wrap">
-  <div class="pn">05</div><h2>About <span>me</span></h2><p>Experience, education, awards and certificates.</p>
+  <div class="pn">05</div><h2>Events <span>&amp; Conferences</span></h2><p>Exhibitions, festivals and marketing conferences I took part in.</p>
+</div></div>
+
+<section class="proj" id="events"><div class="wrap">
+  <div class="evlist" id="evList"></div>
+</div></section>
+
+<!-- PART 06 -->
+<div class="part"><div class="wrap">
+  <div class="pn">06</div><h2>About <span>me</span></h2><p>Experience, education, awards and certificates.</p>
 </div></div>
 
 <section id="about"><div class="wrap">
@@ -594,18 +620,8 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
     </div>
   </div>
 
-  <div class="events">
-    <h3 class="ab-h rv">Events &amp; conferences</h3>
-    <div class="evg">
-      <div class="ev hl rv"><div class="evd">Nov 2026 · Exhibitor</div><b>EcoForward Cyprus</b><p>Exhibited my upcycled dress and its creative-process board from “Turn Trash Into Fashion”.</p></div>
-      <div class="ev rv"><div class="evd">May 2025</div><b>Reflect Festival 2025</b><p>Tech &amp; entrepreneurship festival in Limassol.</p></div>
-      <div class="ev rv"><div class="evd">Mar 2025</div><b>Shaping the Wine Tourism Identity &amp; Image of Cyprus</b><p>XDMarComs@CUT &amp; HAO-Dimitra.</p></div>
-      <div class="ev rv"><div class="evd">Oct 2024</div><b>Marketing Next 2024</b><p>Marketing conference.</p></div>
-      <div class="ev rv"><div class="evd">May 2024</div><b>Cyprus Diaspora Forum 2024</b><p>Cyprus Diaspora conference.</p></div>
-    </div>
-  </div>
   <details class="sem rv">
-    <summary><span>All seminars, conferences &amp; workshops</span><em>13</em></summary>
+    <summary><span>Seminars, conferences &amp; workshops</span><em>13</em></summary>
     <ul>
       <li><b>EcoForward Cyprus</b>Exhibitor · Nov 2026</li>
       <li><b>Reflect Festival 2025</b>Tech &amp; Entrepreneurship Festival · May 2025</li>
@@ -668,6 +684,20 @@ const WEBSITES = [
     desc:"Corporate website for a chrono-exposomics and space-health company." },
 ];
 
+/* Events: add photos in assets/img/events/<id>/01.jpg … and set photos:N */
+const EVENTS = [
+  { id:"ecoforward", date:"Nov 2026", role:"Exhibitor", title:"EcoForward Cyprus",
+    text:"Exhibited my upcycled dress and its creative-process board from the “Turn Trash Into Fashion” student fashion show.", photos:0 },
+  { id:"reflect", date:"May 2025", role:"Attendee", title:"Reflect Festival 2025",
+    text:"Tech &amp; entrepreneurship festival in Limassol.", photos:0 },
+  { id:"winetourism", date:"Mar 2025", role:"Attendee", title:"Shaping the Wine Tourism Identity &amp; Image of Cyprus",
+    text:"Event by XDMarComs@CUT &amp; HAO-Dimitra.", photos:0 },
+  { id:"marketingnext", date:"Oct 2024", role:"Attendee", title:"Marketing Next 2024",
+    text:"Marketing conference.", photos:0 },
+  { id:"diaspora", date:"May 2024", role:"Attendee", title:"Cyprus Diaspora Forum 2024",
+    text:"Cyprus Diaspora conference.", photos:0 },
+];
+
 /* image sizes (auto-generated) */
 const DIMS = {"assets/img/araxe/01.jpg":[1080,1080],"assets/img/araxe/02.jpg":[1080,1080],"assets/img/araxe/03.jpg":[1080,1080],"assets/img/araxe/04.jpg":[1080,1080],"assets/img/araxe/05.jpg":[1080,1080],"assets/img/araxe/06.jpg":[1080,1080],"assets/img/araxe/07.jpg":[1080,1080],"assets/img/araxe/08.jpg":[1080,1080],"assets/img/araxe/09.jpg":[1080,1080],"assets/img/araxe/10.jpg":[1080,1080],"assets/img/brandwaves/01.jpg":[1080,1350],"assets/img/brandwaves/02.jpg":[1080,1080],"assets/img/brandwaves/03.jpg":[1080,1080],"assets/img/brandwaves/04.jpg":[1080,1080],"assets/img/brandwaves/05.jpg":[1080,1080],"assets/img/brandwaves/06.jpg":[1080,1080],"assets/img/brandwaves/07.jpg":[1080,1080],"assets/img/djshep/01.jpg":[1080,1080],"assets/img/djshep/02.jpg":[1080,1080],"assets/img/djshep/03.jpg":[1080,1080],"assets/img/fashion/board-1.jpg":[1241,1755],"assets/img/fashion/board-2.jpg":[1241,1755],"assets/img/fashion/board-3.jpg":[1241,1755],"assets/img/fashion/board-4.jpg":[1241,1755],"assets/img/fashion/board-5.jpg":[1241,1755],"assets/img/fashion/board-6.jpg":[1241,1755],"assets/img/fashion/fire-1.jpg":[1600,1066],"assets/img/fashion/fire-2.jpg":[1600,1066],"assets/img/fashion/fire-3.jpg":[1600,1066],"assets/img/fashion/fire-4.jpg":[1600,1066],"assets/img/fashion/fire-5.jpg":[1600,1066],"assets/img/neura/01.jpg":[1400,1051],"assets/img/neura/02.jpg":[1082,1340],"assets/img/neura/03.jpg":[1082,897],"assets/img/neura/04.jpg":[933,1400],"assets/img/neura/05.jpg":[1120,1400],"assets/img/neura/06.jpg":[1400,1085],"assets/img/neura/07.jpg":[1080,1080],"assets/img/neura/08.jpg":[1080,1080],"assets/img/neura/09.jpg":[1080,1080],"assets/img/neura/10.jpg":[1080,1080],"assets/img/neura/11.jpg":[1080,1080],"assets/img/neura/12.jpg":[1080,1080],"assets/img/neura/13.jpg":[1080,1080],"assets/img/neura/14.jpg":[1080,1080],"assets/img/neura/15.jpg":[1080,1080],"assets/img/neura/16.jpg":[1080,1080],"assets/img/neura/17.jpg":[1080,1080],"assets/img/neura/18.jpg":[1080,1080],"assets/img/neura/19.jpg":[1080,1080],"assets/img/ugc/01.jpg":[803,1400],"assets/img/ugc/02.jpg":[840,1400],"assets/img/ugc/03.jpg":[800,1400],"assets/img/ugc/04.jpg":[799,1400],"assets/img/ugc/05.jpg":[798,1400],"assets/img/ugc/06.jpg":[787,1400],"assets/img/ugc/07.jpg":[1070,1400],"assets/img/ugc/08.jpg":[798,1400],"assets/img/ugc/09.jpg":[799,1400],"assets/img/ugc/10.jpg":[797,1400],"assets/img/ugc/11.jpg":[796,1400],"assets/img/ugc/12.jpg":[806,1400],"assets/img/ugc/13.jpg":[1080,1069],"assets/img/ugc/14.jpg":[801,1400],"assets/img/ugc/15.jpg":[810,1400],"assets/img/ugc/16.jpg":[854,1400],"assets/img/zirconzone/01.jpg":[1066,1600],"assets/img/zirconzone/02.jpg":[1066,1600],"assets/img/zirconzone/03.jpg":[1066,1600],"assets/img/zirconzone/04.jpg":[1066,1600],"assets/img/zirconzone/05.jpg":[1066,1600],"assets/img/zirconzone/06.jpg":[1066,1600],"assets/img/zirconzone/07.jpg":[1600,1066]};
 
@@ -685,6 +715,7 @@ const GAL = {
   board:      {name:"Look 02 · Air · process board", files:Array.from({length:6},(_,i)=>`assets/img/fashion/board-${i+1}.jpg`)},
 };
 
+EVENTS.forEach(e=>{ GAL["ev-"+e.id]={name:e.title.replace(/&amp;/g,"&"),files:Array.from({length:e.photos},(_,i)=>`assets/img/events/${e.id}/${String(i+1).padStart(2,"0")}.jpg`)}; });
 /* =============== RENDER =============== */
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 $("#mailA").href = "mailto:"+EMAIL; $("#mailT").textContent = EMAIL; $("#yr").textContent = new Date().getFullYear();
@@ -693,6 +724,15 @@ const ICON_ZOOM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" st
 const ICON_L = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg>';
 const ICON_R = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>';
 const ar = f => { const d = DIMS[f]; return d ? `${d[0]}/${d[1]}` : "4/5"; };
+
+/* events */
+document.getElementById("evList").innerHTML = EVENTS.map((e,k)=>{
+  const g=GAL["ev-"+e.id], has=g.files.length>0;
+  const pics = has ? `<div class="evpics">${g.files.slice(0,3).map((f,i)=>`<figure class="slide" data-gal="ev-${e.id}" data-i="${i}" style="height:auto"><img loading="lazy" src="${f}" alt="${g.name} ${i+1}"><span class="zoom">${ICON_ZOOM}</span>${i===2&&g.files.length>3?`<span class="more">+${g.files.length-3}</span>`:""}</figure>`).join("")}</div>` : "";
+  return `<article class="evrow rv${has?" has":""}${e.role==="Exhibitor"?" hl":""}">
+    <div class="evmeta"><span class="evdate">${e.date}</span><span class="evrole">${e.role}</span></div>
+    <div class="evbody"><h4>${e.title}</h4><p>${e.text}</p></div>${pics}</article>`;
+}).join("");
 
 /* rails */
 $$(".rail[data-gal]").forEach(rail=>{
