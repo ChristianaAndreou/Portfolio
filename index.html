@@ -779,7 +779,7 @@ if (vr) {
       : `<div class="slide vid"><video src="assets/video/boucles/${v.file}" playsinline loop preload="metadata"></video><span class="pl"></span></div>`).join("");
   } else { vr.outerHTML = '<div class="soon"><div><b>Videos coming soon</b>PR videos with Boucles Project</div></div>'; $('.ctrl[data-for="boucles"]')?.remove(); $('.prog[data-for="boucles"]')?.remove(); }
 }
-if (!GAL.prozis.files.length) { const r=$('.rail[data-gal="prozis"]'); if(r){ r.outerHTML='<div class="soon"><div><b>Photos coming soon</b>PR photos with Prozis</div></div>'; $('.ctrl[data-for="prozis"]')?.remove(); $('.prog[data-for="prozis"]')?.remove(); } }
+if (!GAL.prozis.files.length) { $('#prozis')?.remove(); $$('a[href="#prozis"]').forEach(a=>a.remove()); }
 
 /* controls + progress */
 $$(".ctrl[data-for]").forEach(c=>{
@@ -793,8 +793,8 @@ $$(".ctrl[data-for]").forEach(c=>{
     const max=rail.scrollWidth-rail.clientWidth, p=max>0?rail.scrollLeft/max:1;
     pb.disabled=rail.scrollLeft<4; nb.disabled=rail.scrollLeft>max-4;
     if(bar){ const w=Math.max(rail.clientWidth/rail.scrollWidth,.08); bar.style.width=(w*100)+"%"; bar.style.transform=`translateX(${p*(1/w-1)*100}%)`; }
-    const kids=[...rail.children], x=rail.scrollLeft+rail.clientWidth*.25; let idx=0;
-    kids.forEach((k,i)=>{ if(k.offsetLeft<=x+parseFloat(getComputedStyle(rail).paddingLeft)) idx=i; });
+    const kids=[...rail.children], base=kids[0]?kids[0].offsetLeft:0; let idx=0;
+    kids.forEach((k,i)=>{ if(k.offsetLeft-base<=rail.scrollLeft+8) idx=i; });
     if(p>.995) idx=kids.length-1; cnt.textContent=n2(idx+1);
   };
   rail.addEventListener("scroll",upd,{passive:true}); addEventListener("resize",upd); setTimeout(upd,300); upd();
