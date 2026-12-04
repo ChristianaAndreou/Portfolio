@@ -156,6 +156,8 @@ h1 span{color:var(--blue)}
 .slide.vid .pl{position:absolute;left:16px;bottom:16px;width:50px;height:50px;border-radius:50%;background:#fff;display:grid;place-items:center;transition:opacity .2s}
 .slide.vid .pl:after{content:"";border-left:13px solid var(--black);border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px}
 .slide.vid.on .pl{opacity:0}
+.slide.vid.drive{cursor:default}
+.slide.vid.drive iframe{width:100%;height:100%;border:0;display:block}
 
 /* ---------- websites ---------- */
 .sites{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -697,7 +699,10 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
 const EMAIL = "christiana.andreou99@gmail.com";
 
 /* Boucles videos: put files in assets/video/boucles/ and list them, e.g. {file:"boucles-1.mp4", title:"3 curly hairstyles"} */
-const BOUCLES_VIDEOS = [];
+const BOUCLES_VIDEOS = [
+  { drive:"1d8NT0sYC_4Rg5WhRiq9yvAoLNF_hsefB" },
+  { drive:"1n7ujlJkpLrmB74-XVnvtMqDOfN8-WVRD" },
+];
 /* Prozis photos: put files in assets/img/prozis/ and list them, e.g. "01.jpg" */
 const PROZIS_PHOTOS = [];
 
@@ -769,7 +774,9 @@ $$(".rail[data-gal]").forEach(rail=>{
 const vr = $('.rail[data-vid="boucles"]');
 if (vr) {
   if (BOUCLES_VIDEOS.length) {
-    vr.innerHTML = BOUCLES_VIDEOS.map(v=>`<div class="slide vid"><video src="assets/video/boucles/${v.file}" playsinline loop preload="metadata"></video><span class="pl"></span></div>`).join("");
+    vr.innerHTML = BOUCLES_VIDEOS.map(v=> v.drive
+      ? `<div class="slide vid drive"><iframe src="https://drive.google.com/file/d/${v.drive}/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Boucles Project video"></iframe></div>`
+      : `<div class="slide vid"><video src="assets/video/boucles/${v.file}" playsinline loop preload="metadata"></video><span class="pl"></span></div>`).join("");
   } else { vr.outerHTML = '<div class="soon"><div><b>Videos coming soon</b>PR videos with Boucles Project</div></div>'; $('.ctrl[data-for="boucles"]')?.remove(); $('.prog[data-for="boucles"]')?.remove(); }
 }
 if (!GAL.prozis.files.length) { const r=$('.rail[data-gal="prozis"]'); if(r){ r.outerHTML='<div class="soon"><div><b>Photos coming soon</b>PR photos with Prozis</div></div>'; $('.ctrl[data-for="prozis"]')?.remove(); $('.prog[data-for="prozis"]')?.remove(); } }
