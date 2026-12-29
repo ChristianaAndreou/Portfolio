@@ -517,6 +517,25 @@ footer{font-size:12px}
 @media(max-width:600px){.hero-grid{gap:14px}.hero-interactive{padding:16px 13px 13px;border-radius:19px}.hi-stage{height:215px}.hi-center{width:116px;height:116px}.hi-center span{font-size:38px}.orbit-one{width:235px}.orbit-two{width:195px}.hi-float-a{left:1%}.hi-float-b{right:0}.hi-float-c{left:7%}.hi-tab{padding:10px 8px}.hi-tab b{font-size:14px}.hi-tab small{font-size:8px}.hi-detail{min-height:108px}}
 @media(prefers-reduced-motion:reduce){.hi-orbit,.hi-glow,.hi-float{animation:none!important}}
 
+
+/* Refined editorial hero showcase */
+.hero-showcase{width:100%;max-width:570px;margin-left:auto;align-self:center;background:#fff;border:1px solid var(--line);padding:30px 32px 22px;position:relative;box-shadow:0 24px 70px -48px rgba(11,11,12,.28)}
+.hero-showcase:before{content:"";position:absolute;top:-1px;left:32px;width:62px;height:3px;background:var(--blue)}
+.showcase-head,.showcase-footer{display:flex;justify-content:space-between;align-items:center;font-size:9px;font-weight:700;letter-spacing:.16em;color:var(--grey);padding-bottom:22px}
+.showcase-head span:last-child{color:var(--blue)}
+.showcase-item{display:flex;align-items:center;gap:18px;text-decoration:none;color:var(--black);padding:23px 0;border-top:1px solid var(--line);transition:padding .25s ease,color .25s ease}
+.showcase-item:hover{padding-left:8px;color:var(--blue)}
+.showcase-no{font-family:var(--disp);font-size:13px;color:var(--blue);font-weight:600;align-self:flex-start;padding-top:3px}
+.showcase-copy{display:flex;flex-direction:column;gap:7px;flex:1}
+.showcase-copy b{font-family:var(--disp);font-size:clamp(20px,2.1vw,27px);font-weight:600;letter-spacing:-.045em}
+.showcase-copy small{font-size:11px;color:var(--grey);letter-spacing:.01em}
+.showcase-arrow{font-size:22px;color:var(--blue);transition:transform .25s ease}
+.showcase-item:hover .showcase-arrow{transform:translate(3px,-3px)}
+.showcase-footer{border-top:1px solid var(--line);padding:19px 0 0;margin-top:3px;padding-bottom:0}
+.showcase-footer>span:last-child{font-family:var(--disp);font-size:25px;letter-spacing:-.08em;color:var(--black)}
+.showcase-dot{color:var(--blue)}
+@media(max-width:1000px){.hero-showcase{max-width:620px;margin:18px auto 8px}}
+@media(max-width:600px){.hero-showcase{padding:24px 20px 19px}.hero-showcase:before{left:20px}.showcase-item{padding:19px 0;gap:13px}.showcase-copy b{font-size:21px}.showcase-copy small{font-size:10px}.showcase-head{padding-bottom:17px}}
 </style>
 </head>
 <body>
@@ -550,37 +569,22 @@ footer{font-size:12px}
 <header class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <div class="hero-kicker rv"><span></span> LIMASSOL, CYPRUS · AVAILABLE FOR PROJECTS</div>
+      
       <h1 class="rv">Christiana<br><span>Andreou.</span></h1>
       <p class="hero-role rv">Marketing Communications Specialist <i>×</i> Creative Content Creator</p>
-      <p class="lead rv">I bring together <b>strategy, creative content and digital execution</b> to help brands communicate with clarity and personality — from the first idea to the final experience.</p>
+      <p class="lead rv">I turn ideas into <b>thoughtful communication, engaging content and meaningful digital experiences.</b></p>
       <div class="hero-specialisms rv"><span>Content &amp; storytelling</span><span>Digital marketing</span><span>Web design &amp; development</span></div>
       <div class="ctas rv">
         <a href="#content" class="btn blue">Explore selected work <span aria-hidden="true">↗</span></a>
         <a href="#contact" class="btn ghost">Let's connect</a>
       </div>
     </div>
-    <div class="hero-interactive rv" aria-label="Explore my creative process">
-      <div class="hi-topline"><span>MY CREATIVE PROCESS</span><span>01 — 03</span></div>
-      <div class="hi-stage">
-        <div class="hi-orbit orbit-one"></div><div class="hi-orbit orbit-two"></div>
-        <div class="hi-glow"></div>
-        <div class="hi-center"><span>CA</span><small>IDEAS<br>IN MOTION</small></div>
-        <div class="hi-float hi-float-a">✳ <span>Curiosity</span></div>
-        <div class="hi-float hi-float-b">↗ <span>Creativity</span></div>
-        <div class="hi-float hi-float-c">◎ <span>Strategy</span></div>
-      </div>
-      <div class="hi-tabs" role="group" aria-label="Choose a creative discipline">
-        <button class="hi-tab active" type="button" data-hi="think" aria-pressed="true"><span>01</span><b>Think</b><small>Strategy</small><i>↗</i></button>
-        <button class="hi-tab" type="button" data-hi="create" aria-pressed="false"><span>02</span><b>Create</b><small>Content</small><i>↗</i></button>
-        <button class="hi-tab" type="button" data-hi="build" aria-pressed="false"><span>03</span><b>Build</b><small>Digital</small><i>↗</i></button>
-      </div>
-      <div class="hi-detail" aria-live="polite">
-        <span class="hi-detail-num">01 / THINK</span>
-        <p>Every strong idea starts with understanding the audience, the message and the bigger picture.</p>
-        <a href="#about" class="hi-link">Discover my approach <span>↗</span></a>
-      </div>
-      <div class="hi-foot"><span>STRATEGY · CONTENT · DIGITAL</span><span class="hi-foot-mark">DESIGNED TO CONNECT <b>✳</b></span></div>
+    <div class="hero-showcase rv" aria-label="Selected areas of work">
+      <div class="showcase-head"><span>WHAT I DO</span><span>01 — 03</span></div>
+      <a class="showcase-item" href="#content"><span class="showcase-no">01</span><span class="showcase-copy"><b>Content creation</b><small>Visual storytelling · Social media · UGC</small></span><span class="showcase-arrow">↗</span></a>
+      <a class="showcase-item" href="#websites"><span class="showcase-no">02</span><span class="showcase-copy"><b>Digital experiences</b><small>Web design · Websites · E-commerce</small></span><span class="showcase-arrow">↗</span></a>
+      <a class="showcase-item" href="#about"><span class="showcase-no">03</span><span class="showcase-copy"><b>Marketing &amp; strategy</b><small>Brand communication · Research</small></span><span class="showcase-arrow">↗</span></a>
+      <div class="showcase-footer"><span>SELECTED SKILLS &amp; PROJECTS</span><span>CA<span class="showcase-dot">.</span></span></div>
     </div>
   </div>
   <div class="hero-bottom wrap"><span>SCROLL TO EXPLORE</span><span class="hero-line"></span><span>STRATEGY · CONTENT · DIGITAL</span></div>
