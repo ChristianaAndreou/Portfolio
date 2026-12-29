@@ -101,6 +101,21 @@ h1 span{color:var(--blue)}
 .roles span{font-family:var(--disp);font-size:clamp(16px,1.6vw,20px);font-weight:600;letter-spacing:-.01em;padding:9px 18px;border-radius:999px;border:1.5px solid var(--black);background:#fff}
 .roles span:first-child{background:var(--black);color:#fff}
 .roles span:last-child{border-color:var(--blue);color:var(--blue)}
+/* Interactive hero tabs */
+const heroCopy = {
+  think: {label:"01 / THINK", text:"Every strong idea starts with understanding the audience, the message and the bigger picture.", link:"Discover my approach", href:"#about"},
+  create: {label:"02 / CREATE", text:"From lifestyle photography to short-form video, I turn ideas into content with personality and purpose.", link:"Explore content projects", href:"#content"},
+  build: {label:"03 / BUILD", text:"I design and develop digital experiences that bring a brand's message to life.", link:"View website projects", href:"#websites"}
+};
+$(".hi-tab").forEach(tab=>tab.addEventListener("click",()=>{
+  const item=heroCopy[tab.dataset.hi]; if(!item)return;
+  $(".hi-tab").forEach(t=>{const active=t===tab;t.classList.toggle("active",active);t.setAttribute("aria-pressed",String(active));});
+  const detail=$(".hi-detail");
+  detail.querySelector(".hi-detail-num").textContent=item.label;
+  detail.querySelector("p").textContent=item.text;
+  const link=detail.querySelector(".hi-link");link.innerHTML=item.link+' <span>↗</span>';link.href=item.href;
+}));
+
 /* marquee */
 .marquee{padding:46px 0 10px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .mtrack{display:flex;gap:14px;width:max-content;animation:mq 60s linear infinite}
@@ -461,12 +476,46 @@ footer{font-size:12px}
 }
 
 
-/* Homepage hero: typography-led, no photo collage */
-.hero-grid{grid-template-columns:1fr;min-height:0;max-width:var(--max);padding-top:44px;padding-bottom:58px}
-.hero-copy{max-width:900px;padding:12px 0 24px}
-.hero .lead{max-width:700px}
-.hero-specialisms{max-width:720px}
-@media(max-width:1000px){.hero-grid{grid-template-columns:1fr;padding-top:22px;padding-bottom:38px}}
+/* Interactive creative hero */
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(390px,.98fr);gap:clamp(34px,5vw,76px);align-items:center;min-height:620px;padding-top:30px;padding-bottom:42px}
+.hero-copy{max-width:680px;padding:12px 0 24px}
+.hero .lead{max-width:620px}
+.hero-specialisms{max-width:650px}
+.hero-interactive{position:relative;max-width:550px;width:100%;margin-left:auto;padding:20px 21px 16px;border:1px solid rgba(20,30,55,.09);border-radius:24px;background:linear-gradient(145deg,#fff 5%,#f7f9ff 58%,#edf2ff 100%);box-shadow:0 28px 80px -48px rgba(18,44,105,.34);overflow:hidden}
+.hero-interactive:before{content:"";position:absolute;width:270px;height:270px;right:-100px;top:-115px;border-radius:50%;background:rgba(0,74,173,.07);filter:blur(2px)}
+.hi-topline,.hi-foot{display:flex;justify-content:space-between;align-items:center;color:#818895;font-size:9px;font-weight:800;letter-spacing:.14em;position:relative;z-index:2}
+.hi-stage{height:245px;position:relative;display:grid;place-items:center;overflow:hidden}
+.hi-glow{position:absolute;width:205px;height:205px;border-radius:50%;background:radial-gradient(circle,rgba(0,74,173,.16),rgba(0,74,173,.035) 58%,transparent 72%);animation:hi-breathe 5s ease-in-out infinite}
+.hi-orbit{position:absolute;border:1px solid rgba(0,74,173,.17);border-radius:50%;transform:rotate(-25deg)}
+.orbit-one{width:275px;height:140px;animation:hi-spin 18s linear infinite}
+.orbit-two{width:225px;height:190px;transform:rotate(48deg);border-style:dashed;animation:hi-spin 26s linear infinite reverse}
+.hi-center{width:132px;height:132px;border-radius:38px;background:linear-gradient(145deg,#0755bd,#003b8f);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;box-shadow:0 18px 45px -18px rgba(0,74,173,.65);transform:rotate(-7deg);z-index:1}
+.hi-center span{font-family:var(--disp);font-size:43px;line-height:1;font-weight:800;letter-spacing:-.09em}
+.hi-center small{text-align:center;font-size:8px;line-height:1.35;letter-spacing:.18em;font-weight:700;opacity:.8}
+.hi-float{position:absolute;z-index:2;display:flex;align-items:center;gap:7px;padding:9px 12px;border:1px solid rgba(0,74,173,.11);border-radius:99px;background:rgba(255,255,255,.92);box-shadow:0 10px 24px -17px rgba(12,35,75,.38);font-size:17px;color:var(--blue);animation:hi-float 5s ease-in-out infinite}
+.hi-float span{font-size:10px;font-weight:700;color:#4f5664;letter-spacing:.01em}
+.hi-float-a{top:26px;left:8%;animation-delay:-1s}.hi-float-b{right:4%;top:87px;animation-delay:-2.2s}.hi-float-c{bottom:20px;left:15%;animation-delay:-3.3s}
+.hi-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;position:relative;z-index:2}
+.hi-tab{position:relative;text-align:left;display:grid;grid-template-columns:1fr auto;gap:2px 6px;padding:12px 12px 11px;border:1px solid #e6eaf2;border-radius:13px;background:rgba(255,255,255,.78);color:#222733;cursor:pointer;transition:transform .22s ease,border-color .22s ease,background .22s ease,box-shadow .22s ease}
+.hi-tab:hover{transform:translateY(-3px);border-color:rgba(0,74,173,.35)}
+.hi-tab.active{background:#064ba9;color:#fff;border-color:#064ba9;box-shadow:0 10px 22px -15px rgba(0,74,173,.8)}
+.hi-tab>span{grid-column:1/-1;font-size:8px;letter-spacing:.12em;opacity:.62;font-weight:800}
+.hi-tab b{font-family:var(--disp);font-size:16px;letter-spacing:-.03em}
+.hi-tab small{font-size:9px;opacity:.72}
+.hi-tab i{grid-column:2;grid-row:2/4;align-self:center;font-style:normal;font-size:16px}
+.hi-detail{min-height:100px;padding:17px 3px 8px;position:relative;z-index:2}
+.hi-detail-num{font-size:9px;letter-spacing:.13em;color:var(--blue);font-weight:800}
+.hi-detail p{font-size:12px;line-height:1.55;color:#555e6d;margin:7px 0 9px;max-width:430px}
+.hi-link{font-size:10px;font-weight:800;color:#172033;text-decoration:none}
+.hi-link span{color:var(--blue);padding-left:4px}
+.hi-foot{border-top:1px solid #e5e9f1;padding-top:13px;font-size:8px;letter-spacing:.12em}
+.hi-foot-mark{color:#7d8491}.hi-foot-mark b{color:var(--blue);font-size:13px;padding-left:4px}
+@keyframes hi-spin{to{transform:rotate(335deg)}}
+@keyframes hi-breathe{50%{transform:scale(1.13);opacity:.7}}
+@keyframes hi-float{50%{translate:0 -7px}}
+@media(max-width:1000px){.hero-grid{grid-template-columns:1fr;min-height:0;gap:22px;padding-top:22px;padding-bottom:38px}.hero-copy{max-width:820px}.hero-interactive{max-width:620px;margin:0 auto 10px}}
+@media(max-width:600px){.hero-grid{gap:14px}.hero-interactive{padding:16px 13px 13px;border-radius:19px}.hi-stage{height:215px}.hi-center{width:116px;height:116px}.hi-center span{font-size:38px}.orbit-one{width:235px}.orbit-two{width:195px}.hi-float-a{left:1%}.hi-float-b{right:0}.hi-float-c{left:7%}.hi-tab{padding:10px 8px}.hi-tab b{font-size:14px}.hi-tab small{font-size:8px}.hi-detail{min-height:108px}}
+@media(prefers-reduced-motion:reduce){.hi-orbit,.hi-glow,.hi-float{animation:none!important}}
 
 </style>
 </head>
@@ -511,7 +560,28 @@ footer{font-size:12px}
         <a href="#contact" class="btn ghost">Let's connect</a>
       </div>
     </div>
-
+    <div class="hero-interactive rv" aria-label="Explore my creative process">
+      <div class="hi-topline"><span>MY CREATIVE PROCESS</span><span>01 — 03</span></div>
+      <div class="hi-stage">
+        <div class="hi-orbit orbit-one"></div><div class="hi-orbit orbit-two"></div>
+        <div class="hi-glow"></div>
+        <div class="hi-center"><span>CA</span><small>IDEAS<br>IN MOTION</small></div>
+        <div class="hi-float hi-float-a">✳ <span>Curiosity</span></div>
+        <div class="hi-float hi-float-b">↗ <span>Creativity</span></div>
+        <div class="hi-float hi-float-c">◎ <span>Strategy</span></div>
+      </div>
+      <div class="hi-tabs" role="group" aria-label="Choose a creative discipline">
+        <button class="hi-tab active" type="button" data-hi="think" aria-pressed="true"><span>01</span><b>Think</b><small>Strategy</small><i>↗</i></button>
+        <button class="hi-tab" type="button" data-hi="create" aria-pressed="false"><span>02</span><b>Create</b><small>Content</small><i>↗</i></button>
+        <button class="hi-tab" type="button" data-hi="build" aria-pressed="false"><span>03</span><b>Build</b><small>Digital</small><i>↗</i></button>
+      </div>
+      <div class="hi-detail" aria-live="polite">
+        <span class="hi-detail-num">01 / THINK</span>
+        <p>Every strong idea starts with understanding the audience, the message and the bigger picture.</p>
+        <a href="#about" class="hi-link">Discover my approach <span>↗</span></a>
+      </div>
+      <div class="hi-foot"><span>STRATEGY · CONTENT · DIGITAL</span><span class="hi-foot-mark">DESIGNED TO CONNECT <b>✳</b></span></div>
+    </div>
   </div>
   <div class="hero-bottom wrap"><span>SCROLL TO EXPLORE</span><span class="hero-line"></span><span>STRATEGY · CONTENT · DIGITAL</span></div>
   <div class="marquee"><div class="mtrack" id="mtrack"></div></div>
