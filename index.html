@@ -536,6 +536,23 @@ footer{font-size:12px}
 .showcase-dot{color:var(--blue)}
 @media(max-width:1000px){.hero-showcase{max-width:620px;margin:18px auto 8px}}
 @media(max-width:600px){.hero-showcase{padding:24px 20px 19px}.hero-showcase:before{left:20px}.showcase-item{padding:19px 0;gap:13px}.showcase-copy b{font-size:21px}.showcase-copy small{font-size:10px}.showcase-head{padding-bottom:17px}}
+
+/* Zircon Zone founder case study */
+.zz-case{border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,48px);margin:0 0 42px;background:#fff;box-shadow:0 22px 60px -48px rgba(11,11,12,.35)}
+.zz-case-top{display:grid;grid-template-columns:1fr 190px;gap:30px;align-items:center}
+.zz-case-copy h4{font-family:var(--disp);font-size:clamp(30px,4.2vw,52px);line-height:1;letter-spacing:-.04em;margin:0 0 18px}
+.zz-case-copy>p,.zz-case-bottom p{color:var(--grey);font-size:15.5px;max-width:780px}
+.zz-case-logo{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;display:grid;place-items:center;aspect-ratio:1}
+.zz-case-logo img{width:100%;height:auto;object-fit:contain}
+.zz-case-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:12px;margin:30px 0}
+.zz-case-grid figure{height:260px;border-radius:15px;overflow:hidden;background:var(--soft)}
+.zz-case-grid img{width:100%;height:100%;object-fit:cover}
+.zz-case-bottom{display:grid;grid-template-columns:1fr 1fr;gap:28px;border-top:1px solid var(--line);padding-top:24px}
+.zz-case-bottom h5{font-family:var(--disp);font-size:19px;margin-bottom:7px}
+.zz-case-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;padding-top:20px;border-top:1px solid var(--line)}
+.zz-case-links a{font-size:13px;font-weight:600;color:var(--blue);padding:9px 13px;border:1px solid var(--line);border-radius:999px}
+.zz-case-links a:hover{background:var(--blue-soft);border-color:var(--blue-soft)}
+@media(max-width:700px){.zz-case-top{grid-template-columns:1fr}.zz-case-logo{width:125px;grid-row:1}.zz-case-grid{grid-template-columns:1fr 1fr}.zz-case-grid figure{height:190px}.zz-case-grid figure:first-child{grid-column:1/-1;height:230px}.zz-case-bottom{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -736,6 +753,37 @@ footer{font-size:12px}
     <h3 class="rv">Designed to work.<br>Built to connect.</h3>
     <p class="desc rv">A selection of websites I've designed and developed, bringing together structure, visual design and clear communication.</p>
   </div></div>
+  <article class="zz-case rv">
+    <div class="zz-case-top">
+      <div class="zz-case-copy">
+        <div class="kick">FOUNDER PROJECT <em>· 2023 — Present</em></div>
+        <h4>Building a jewellery brand<br>from the ground up.</h4>
+        <p>Zircon Zone is my own online jewellery brand, founded in 2023. I created the brand identity and built its digital presence from scratch, while managing the creative, commercial and day-to-day operations of the business.</p>
+        <div class="pills">
+          <span class="pill">Founder &amp; Brand Management</span><span class="pill">Logo &amp; Visual Identity</span><span class="pill">Product Styling &amp; Assembly</span><span class="pill">Photography</span><span class="pill">E-commerce Website</span><span class="pill">Social Media</span><span class="pill">Customer Experience</span><span class="pill">Event Management</span>
+        </div>
+      </div>
+      <div class="zz-case-logo"><img src="https://christianaandreou.github.io/zirconzone/images/web/logo.png" alt="Zircon Zone logo" loading="lazy"></div>
+    </div>
+    <div class="zz-case-grid">
+      <figure><img src="assets/img/zirconzone/01.jpg" alt="Zircon Zone product photography" loading="lazy"></figure>
+      <figure><img src="assets/img/zirconzone/02.jpg" alt="Zircon Zone jewellery styling" loading="lazy"></figure>
+      <figure><img src="assets/img/zirconzone/03.jpg" alt="Zircon Zone jewellery collection" loading="lazy"></figure>
+    </div>
+    <div class="zz-case-bottom">
+      <div><h5>From product to customer experience</h5>
+        <p>I curate stainless steel jewellery collections and assemble or customise selected pieces. I also photograph products, create social content, prepare packaging, respond to customer messages, manage orders, update the website and source opportunities to take the brand offline through markets and events.</p>
+      </div>
+      <div><h5>Online &amp; in-person presence</h5>
+        <p>The brand connects its online shop and social channels with face-to-face experiences. I identify relevant markets, organise participation, prepare the product display and handle customer interactions and sales at each event.</p>
+      </div>
+    </div>
+    <div class="zz-case-links">
+      <a href="https://christianaandreou.github.io/zirconzone/" target="_blank" rel="noopener">Explore the website ↗</a>
+      <a href="https://www.instagram.com/zirconzone/" target="_blank" rel="noopener">Instagram ↗</a>
+      <a href="https://christianaandreou.github.io/zirconzone/events.html" target="_blank" rel="noopener">Markets &amp; events ↗</a>
+    </div>
+  </article>
   <div class="sites" id="siteGrid"></div>
 </div></section>
 
@@ -945,7 +993,7 @@ const PROZIS_VIDEO = "assets/video/prozis/01.mp4";
 
 const WEBSITES = [
   { id:"zirconzone", name:"ZirconZone", type:"E-commerce catalogue", url:"https://christianaandreou.github.io/zirconzone",
-    desc:"Online catalogue for a stainless steel jewelry brand." },
+    desc:"My own jewellery brand, built and managed from the ground up — from identity and product photography to e-commerce and customer experience." },
   { id:"xdmarcoms", name:"XDMarComs · CUT", type:"University programme website", url:"https://xdmarcoms.github.io/",
     desc:"Website for the MSc in Experiential & Digital Marketing Communications at Cyprus University of Technology." },
   { id:"chronospace", name:"ChronoSpace Ltd", type:"Corporate website · WordPress", url:"https://chronospaceltd.com/",
