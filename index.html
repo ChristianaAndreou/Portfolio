@@ -577,6 +577,17 @@ footer{font-size:12px}
 .cs-card h5{font-family:var(--disp);font-size:17px;margin:0 0 7px}
 .cs-card p{font-size:12.5px;line-height:1.6;color:var(--grey);margin:0}
 .cs-events{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cs-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cs-card{min-height:0;padding:22px;display:grid;grid-template-columns:38px 1fr;column-gap:14px;align-content:start}
+.cs-card .cs-icon{grid-row:span 2;margin:0;width:38px;height:38px}
+.cs-card h5{font-size:18px;margin:1px 0 6px}
+.cs-card p{font-size:13px;line-height:1.55}
+.cs-events{position:relative;gap:14px}
+.cs-event{position:relative;padding:17px 18px 18px 22px;border-radius:14px}
+.cs-event:before{content:"";position:absolute;left:0;top:15px;bottom:15px;width:3px;border-radius:4px;background:var(--blue)}
+.cs-event h5{font-size:17px;margin:7px 0 4px}
+.cs-event p{font-size:12px;line-height:1.5}
+
 .cs-event{border:1px solid var(--line);border-radius:17px;padding:19px;background:#fff}
 .cs-event time{font-size:10px;color:var(--blue);font-weight:750;letter-spacing:.12em;text-transform:uppercase}
 .cs-event h5{font-family:var(--disp);font-size:19px;margin:9px 0 6px}
@@ -586,7 +597,7 @@ footer{font-size:12px}
 .cs-actions a{padding:12px 17px;border-radius:999px;background:var(--blue);color:#fff;font-size:13px;font-weight:650}
 .cs-actions a.secondary{background:#fff;color:var(--black);border:1px solid var(--line)}
 @media(max-width:850px){.cs-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:650px){.cs-feature-head{grid-template-columns:1fr}.cs-brandmark{max-width:160px;min-height:120px}.cs-gallery{grid-template-columns:1fr 1fr;grid-auto-rows:175px}.cs-gallery figure:first-child{grid-row:span 1;grid-column:1/-1}.cs-gallery figure:nth-child(6){grid-column:auto}.cs-events{grid-template-columns:1fr}.cs-cards{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){.cs-cards{grid-template-columns:1fr}.cs-feature-head{grid-template-columns:1fr}.cs-brandmark{max-width:160px;min-height:120px}.cs-gallery{grid-template-columns:1fr 1fr;grid-auto-rows:175px}.cs-gallery figure:first-child{grid-row:span 1;grid-column:1/-1}.cs-gallery figure:nth-child(6){grid-column:auto}.cs-events{grid-template-columns:1fr}.cs-cards{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -813,22 +824,18 @@ footer{font-size:12px}
       <figure><img src="assets/img/zirconzone/02.jpg" alt="Zircon Zone model-led jewellery photography" loading="lazy"></figure>
       <figure><img src="assets/img/zirconzone/05.jpg" alt="Zircon Zone lifestyle and product styling" loading="lazy"></figure>
     </div>
-    <div class="cs-section-title"><small>WHAT I DO</small><h4>From the first idea to every detail.</h4></div>
+    <div class="cs-section-title"><small>MY ROLE</small><h4>Building the brand, across every touchpoint.</h4></div>
     <div class="cs-cards">
-      <div class="cs-card"><div class="cs-icon">✳</div><h5>Brand identity</h5><p>Logo creation, visual identity and a consistent brand look across every touchpoint.</p></div>
-      <div class="cs-card"><div class="cs-icon">◇</div><h5>Product curation</h5><p>Collection research and selection, product styling, plus assembly and customisation of selected pieces.</p></div>
-      <div class="cs-card"><div class="cs-icon">◉</div><h5>Photography &amp; content</h5><p>Product shoots, model imagery, visual storytelling and social media content.</p></div>
-      <div class="cs-card"><div class="cs-icon">↗</div><h5>Website development</h5><p>Designed and built the online shop from scratch; manage listings and ongoing updates.</p></div>
-      <div class="cs-card"><div class="cs-icon">▤</div><h5>Social media</h5><p>Content planning, posts, stories, product communication and community management.</p></div>
-      <div class="cs-card"><div class="cs-icon">♡</div><h5>Customer experience</h5><p>Direct messages, product guidance, customer relationships and order coordination.</p></div>
-      <div class="cs-card"><div class="cs-icon">□</div><h5>Packaging</h5><p>Product presentation and packaging details that complete the unboxing experience.</p></div>
-      <div class="cs-card"><div class="cs-icon">⌖</div><h5>Markets &amp; events</h5><p>Market research, event participation, display preparation, in-person sales and customer interaction.</p></div>
+      <div class="cs-card"><div class="cs-icon">✳</div><h5>Brand &amp; Product</h5><p>Logo and visual identity, product curation, styling, selected assembly and packaging.</p></div>
+      <div class="cs-card"><div class="cs-icon">↗</div><h5>Digital Presence</h5><p>Website design and development, e-commerce updates and social media management.</p></div>
+      <div class="cs-card"><div class="cs-icon">◉</div><h5>Content &amp; Creative</h5><p>Product photography, model styling, visual storytelling and branded content.</p></div>
+      <div class="cs-card"><div class="cs-icon">♡</div><h5>Customer Experience &amp; Events</h5><p>Customer communication, order management, market participation and in-person sales.</p></div>
     </div>
-    <div class="cs-section-title"><small>BEYOND DIGITAL</small><h4>Meeting the community in person.</h4></div>
+    <div class="cs-section-title"><small>SELECTED EVENTS</small><h4>Taking the brand beyond digital.</h4></div>
     <div class="cs-events">
-      <div class="cs-event"><time>29 November 2025</time><h5>Orama Market</h5><p>My first market experience, introducing the brand to a community of independent creators and innovative ideas.</p></div>
-      <div class="cs-event"><time>9 May 2026</time><h5>For You(th) Festival</h5><p>Second market participation, as part of the Municipality of Limassol festival.</p></div>
-      <div class="cs-event"><time>8 November 2026</time><h5>1st CUT Student Fashion Show</h5><p>Created and contributed three pairs of handmade earrings from recycled materials especially for the event.</p></div>
+      <div class="cs-event"><time>29.11.2025</time><h5>Orama Market</h5><p>First in-person market for the brand.</p></div>
+      <div class="cs-event"><time>09.05.2026</time><h5>For You(th) Festival</h5><p>Market participation at the Limassol Municipality festival.</p></div>
+      <div class="cs-event"><time>08.11.2026</time><h5>1st CUT Student Fashion Show</h5><p>Special contribution: three handmade recycled-material earrings.</p></div>
     </div>
     <p class="cs-footnote">The recycled-material earrings were a special contribution for the fashion show, separate from Zircon Zone's regular stainless steel collections.</p>
     <div class="cs-actions">
