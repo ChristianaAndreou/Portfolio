@@ -537,42 +537,40 @@ footer{font-size:12px}
 @media(max-width:1000px){.hero-showcase{max-width:620px;margin:18px auto 8px}}
 @media(max-width:600px){.hero-showcase{padding:24px 20px 19px}.hero-showcase:before{left:20px}.showcase-item{padding:19px 0;gap:13px}.showcase-copy b{font-size:21px}.showcase-copy small{font-size:10px}.showcase-head{padding-bottom:17px}}
 
-/* Case studies — editorial project layout */
-.cs-intro{display:flex;align-items:end;justify-content:space-between;gap:24px;margin:0 0 34px}
-.cs-feature{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:26px;background:#fff;margin:0 0 26px}
-.cs-feature-head{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;padding:clamp(24px,4vw,48px)}
-.cs-eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--blue)}
-.cs-feature h3{font-family:var(--disp);font-size:clamp(36px,5vw,66px);letter-spacing:-.055em;line-height:.98;margin:13px 0 18px}
+/* Case study visual system */
+.cs-feature{border:1px solid var(--line);border-radius:26px;background:#fff;overflow:hidden;margin-bottom:28px}
+.cs-feature-head{display:grid;grid-template-columns:1fr 190px;gap:26px;align-items:center;padding:clamp(24px,4vw,46px)}
+.cs-eyebrow{font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:var(--blue)}
+.cs-feature h3{font-family:var(--disp);font-size:clamp(38px,5vw,64px);letter-spacing:-.055em;line-height:.98;margin:13px 0}
 .cs-feature h3 span{color:var(--blue)}
-.cs-feature-head p{max-width:660px;color:var(--grey);font-size:16px;line-height:1.75}
-.cs-brandmark{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;display:grid;place-items:center;min-height:220px}
-.cs-brandmark img{width:min(100%,260px);max-height:180px;object-fit:contain}
-.cs-stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.cs-stat{padding:20px 26px}
-.cs-stat+.cs-stat{border-left:1px solid var(--line)}
-.cs-stat strong{display:block;font-family:var(--disp);font-size:30px;letter-spacing:-.04em}
-.cs-stat span{font-size:11px;color:var(--grey);letter-spacing:.1em;text-transform:uppercase}
-.cs-body{padding:clamp(22px,4vw,44px)}
-.cs-section-title{display:flex;align-items:baseline;gap:14px;margin:0 0 18px}
-.cs-section-title small{font-size:11px;color:var(--blue);letter-spacing:.14em;font-weight:700}
-.cs-section-title h4{font-family:var(--disp);font-size:clamp(23px,3vw,34px);letter-spacing:-.035em;margin:0}
-.cs-gallery{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:12px;margin:28px 0 38px}
-.cs-gallery figure{height:280px;border-radius:16px;overflow:hidden;background:var(--soft);margin:0}
-.cs-gallery img{width:100%;height:100%;object-fit:cover}
-.cs-work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 34px;border-top:1px solid var(--line)}
-.cs-work{padding:23px 0;border-bottom:1px solid var(--line)}
-.cs-work h5{font-family:var(--disp);font-size:20px;margin:0 0 8px}
-.cs-work p{font-size:14px;line-height:1.75;color:var(--grey);margin:0}
-.cs-event-list{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
-.cs-event{padding:18px;border:1px solid var(--line);border-radius:15px}
-.cs-event time{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);font-weight:700}
-.cs-event h5{font-family:var(--disp);font-size:18px;margin:9px 0 5px}
-.cs-event p{font-size:13px;line-height:1.6;color:var(--grey);margin:0}
-.cs-note{padding:18px 20px;background:var(--soft);border-radius:14px;margin-top:18px;font-size:13px;line-height:1.7;color:var(--grey)}
-.cs-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.cs-actions a{display:inline-flex;align-items:center;gap:8px;padding:12px 17px;border-radius:999px;background:var(--blue);color:#fff;font-size:13px;font-weight:650}
+.cs-feature-head p{max-width:680px;color:var(--grey);font-size:15px;line-height:1.7;margin:0}
+.cs-brandmark{border:1px solid var(--line);border-radius:20px;padding:20px;display:grid;place-items:center;min-height:170px}
+.cs-brandmark img{width:100%;max-height:140px;object-fit:contain}
+.cs-gallery{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-auto-rows:230px;gap:12px;margin:0 0 34px}
+.cs-gallery figure{margin:0;border-radius:16px;overflow:hidden;background:var(--soft)}
+.cs-gallery figure:first-child{grid-row:span 2}
+.cs-gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.cs-gallery figure:hover img{transform:scale(1.035)}
+.cs-gallery figure:nth-child(6){grid-column:2/4}
+.cs-section-title{display:flex;align-items:center;gap:13px;margin:34px 0 18px}
+.cs-section-title small{color:var(--blue);font-size:10px;font-weight:750;letter-spacing:.14em}
+.cs-section-title h4{font-family:var(--disp);font-size:clamp(22px,3vw,30px);letter-spacing:-.035em;margin:0}
+.cs-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cs-card{padding:19px;border:1px solid var(--line);border-radius:17px;background:#fff;min-height:150px}
+.cs-card .cs-icon{width:34px;height:34px;border-radius:11px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;font-size:16px;margin-bottom:14px}
+.cs-card h5{font-family:var(--disp);font-size:17px;margin:0 0 7px}
+.cs-card p{font-size:12.5px;line-height:1.6;color:var(--grey);margin:0}
+.cs-events{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cs-event{border:1px solid var(--line);border-radius:17px;padding:19px;background:#fff}
+.cs-event time{font-size:10px;color:var(--blue);font-weight:750;letter-spacing:.12em;text-transform:uppercase}
+.cs-event h5{font-family:var(--disp);font-size:19px;margin:9px 0 6px}
+.cs-event p{font-size:12.5px;line-height:1.6;color:var(--grey);margin:0}
+.cs-footnote{font-size:11px;line-height:1.6;color:var(--grey);margin:18px 0 0}
+.cs-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}
+.cs-actions a{padding:12px 17px;border-radius:999px;background:var(--blue);color:#fff;font-size:13px;font-weight:650}
 .cs-actions a.secondary{background:#fff;color:var(--black);border:1px solid var(--line)}
-@media(max-width:700px){.cs-feature-head{grid-template-columns:1fr}.cs-brandmark{min-height:150px;max-width:220px}.cs-stats{grid-template-columns:1fr 1fr}.cs-stat:last-child{grid-column:1/-1;border-left:0;border-top:1px solid var(--line)}.cs-gallery{grid-template-columns:1fr 1fr}.cs-gallery figure{height:190px}.cs-gallery figure:first-child{grid-column:1/-1;height:230px}.cs-work-grid,.cs-event-list{grid-template-columns:1fr}}
+@media(max-width:850px){.cs-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.cs-feature-head{grid-template-columns:1fr}.cs-brandmark{max-width:160px;min-height:120px}.cs-gallery{grid-template-columns:1fr 1fr;grid-auto-rows:175px}.cs-gallery figure:first-child{grid-row:span 1;grid-column:1/-1}.cs-gallery figure:nth-child(6){grid-column:auto}.cs-events{grid-template-columns:1fr}.cs-cards{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -586,7 +584,7 @@ footer{font-size:12px}
       </div></li>
     <li class="dd"><button type="button">PR <span class="car"></span></button>
       <div class="drop"><a href="#boucles">Boucles Project</a><a href="#prozis">Prozis</a></div></li>
-    <li class="dd"><button type="button">Case Studies <span class="car"></span></button><div class="drop"><a href="#zirconzone-case">Zircon Zone · Brand &amp; Digital</a></div></li>
+    <li class="dd"><button type="button">Case Studies <span class="car"></span></button><div class="drop"><a href="#zirconzone-case">Case Study 01 — Zircon Zone</a></div></li>
     <li class="dd"><button type="button">Websites <span class="car"></span></button>
       <div class="drop"><a href="#site-zirconzone">ZirconZone Website</a><a href="#site-xdmarcoms">XDMarComs · CUT</a><a href="#site-chronospace">ChronoSpace Ltd</a></div></li>
     <li><a href="#fashion" class="top">Creative projects</a></li>
@@ -600,7 +598,7 @@ footer{font-size:12px}
   <h6>Content &amp; collaborations</h6>
   <a href="#ugc">Food &amp; Drinks · UGC</a><a href="#zirconzone">ZirconZone</a><a href="#nature">Nature &amp; Places</a><a href="#brandwaves">Brand Waves</a><a href="#neura">Neura Energy</a><a href="#araxe">Araxe & Akou</a><a href="#djshep">DJ Shep</a>
   <h6>PR</h6><a href="#boucles">Boucles Project</a><a href="#prozis">Prozis</a>
-  <h6>More</h6><a href="#case-studies">Case Studies</a><a href="#zirconzone-case">Zircon Zone · Brand &amp; Digital</a><a href="#websites">Websites</a><a href="#fashion">Volunteer</a><a href="#events">Events</a><a href="#about">About</a><a href="#contact">Contact</a>
+  <h6>More</h6><a href="#case-studies">Case Studies</a><a href="#zirconzone-case">Case Study 01 — Zircon Zone</a><a href="#websites">Websites</a><a href="#fashion">Volunteer</a><a href="#events">Events</a><a href="#about">About</a><a href="#contact">Contact</a>
 </div>
 
 <!-- HERO -->
@@ -781,57 +779,51 @@ footer{font-size:12px}
 <!-- CASE STUDIES -->
 <div class="part" id="case-studies"><div class="wrap">
   <div class="pn">04</div><h2>Case <span>Studies</span></h2>
-  <p>Behind the strategy, creative work and experiences that bring a brand to life.</p>
+  <p>A closer look at the brands and projects I bring to life.</p>
 </div></div>
 <section class="proj" id="zirconzone-case"><div class="wrap">
-  <div class="cs-feature rv">
+  <article class="cs-feature rv">
     <div class="cs-feature-head">
       <div>
-        <div class="cs-eyebrow">Case Study 01 · Founder-led brand · 2023 — Present</div>
-        <h3>From a brand idea<br>to <span>a complete experience.</span></h3>
-        <p>I founded Zircon Zone in 2023 and built its brand presence from the ground up. From visual identity and product storytelling to website development, social media, customer relationships and in-person markets, I bring together the creative and operational sides of running an independent jewellery brand.</p>
+        <div class="cs-eyebrow">Case Study 01 <em>· Founder project · 2023 — Present</em></div>
+        <h3>Zircon Zone.<br><span>Made to shine.</span></h3>
+        <p>My own online jewellery brand. I built Zircon Zone from the ground up — shaping its identity, curating its collections and creating the digital and in-person experience around it.</p>
       </div>
-      <div class="cs-brandmark"><img src="https://christianaandreou.github.io/zirconzone/images/web/logo.png" alt="Zircon Zone brand logo" loading="lazy"></div>
+      <div class="cs-brandmark"><img src="https://christianaandreou.github.io/zirconzone/images/web/logo.png" alt="Zircon Zone logo" loading="lazy"></div>
     </div>
-    <div class="cs-stats">
-      <div class="cs-stat"><strong>2023</strong><span>Founded</span></div>
-      <div class="cs-stat"><strong>1,690</strong><span>Instagram followers*</span></div>
-      <div class="cs-stat"><strong>295</strong><span>Published posts*</span></div>
+    <div class="cs-gallery">
+      <figure><img src="assets/img/zirconzone/01.jpg" alt="Zircon Zone jewellery campaign" loading="lazy"></figure>
+      <figure><img src="assets/img/zirconzone/02.jpg" alt="Zircon Zone model and product styling" loading="lazy"></figure>
+      <figure><img src="assets/img/zirconzone/03.jpg" alt="Zircon Zone product photography" loading="lazy"></figure>
+      <figure><img src="assets/img/zirconzone/04.jpg" alt="Zircon Zone jewellery collection" loading="lazy"></figure>
+      <figure><img src="assets/img/zirconzone/05.jpg" alt="Zircon Zone branded content" loading="lazy"></figure>
+      <figure><img src="assets/img/zirconzone/06.jpg" alt="Zircon Zone lifestyle photography" loading="lazy"></figure>
+      <figure><img src="assets/img/zirconzone/07.jpg" alt="Zircon Zone product details" loading="lazy"></figure>
     </div>
-    <div class="cs-body">
-      <div class="cs-section-title"><small>01 / THE BRAND</small><h4>All about shine and sparkle.</h4></div>
-      <p class="desc">Zircon Zone is an independent online jewellery shop offering curated stainless steel pieces for different styles, occasions and everyday wear, including women's and men's collections. The brand is built around accessible style, considered presentation and a personal customer experience. Orders are handled directly through Instagram and Facebook messages, with shipping available across Europe.</p>
-      <div class="cs-gallery">
-        <figure><img src="assets/img/zirconzone/01.jpg" alt="Zircon Zone product and brand photography" loading="lazy"></figure>
-        <figure><img src="assets/img/zirconzone/02.jpg" alt="Zircon Zone jewellery styled on a model" loading="lazy"></figure>
-        <figure><img src="assets/img/zirconzone/03.jpg" alt="Zircon Zone collection and product details" loading="lazy"></figure>
-      </div>
-      <div class="cs-section-title"><small>02 / MY CONTRIBUTION</small><h4>One brand. Every touchpoint.</h4></div>
-      <div class="cs-work-grid">
-        <div class="cs-work"><h5>Brand identity &amp; direction</h5><p>Created the Zircon Zone logo and visual identity, shaping a recognisable look and feel across the online shop, social media, product presentation and packaging.</p></div>
-        <div class="cs-work"><h5>Product curation &amp; styling</h5><p>Research and select the jewellery pieces featured in each collection. Style products for presentation and assemble or customise selected pieces, while keeping the collections cohesive across women's and men's styles.</p></div>
-        <div class="cs-work"><h5>Photography &amp; content creation</h5><p>Plan and produce product photography for the website and social channels, including model-led imagery, close-up product details, collection visuals and branded content. Manage the ongoing content calendar and publishing.</p></div>
-        <div class="cs-work"><h5>Website design &amp; management</h5><p>Designed and developed the brand website from scratch. Organise collections and product pages, upload new arrivals, update prices and content, and maintain the website as the collection evolves.</p></div>
-        <div class="cs-work"><h5>Social media &amp; community</h5><p>Manage the brand's social media presence, create posts, stories and promotional content, communicate product information and build relationships with customers through direct messages.</p></div>
-        <div class="cs-work"><h5>Customer experience &amp; order management</h5><p>Handle customer enquiries, guide customers through product choices, manage incoming orders and coordinate the process from the first message to preparation, packaging and dispatch.</p></div>
-        <div class="cs-work"><h5>Packaging &amp; presentation</h5><p>Develop the unboxing experience through jewellery presentation, packaging materials and branded details, balancing a polished look with practical costs for a small independent shop.</p></div>
-        <div class="cs-work"><h5>Markets, events &amp; sales</h5><p>Identify relevant markets and events, explore participation opportunities, organise the brand's presence, prepare products and displays, and represent Zircon Zone while engaging with customers and handling in-person sales.</p></div>
-      </div>
-      <div class="cs-section-title" style="margin-top:38px"><small>03 / IN-PERSON PRESENCE</small><h4>Taking the brand beyond the screen.</h4></div>
-      <p class="desc">Alongside its online presence, I have introduced Zircon Zone to local audiences through markets and community events, managing preparation, presentation and direct customer interaction.</p>
-      <div class="cs-event-list">
-        <div class="cs-event"><time>29 November 2025</time><h5>Orama Market</h5><p>First market experience, connecting the brand with an audience interested in innovative ideas and independent businesses.</p></div>
-        <div class="cs-event"><time>9 May 2026</time><h5>For You(th) Festival</h5><p>Second market experience, as part of the Municipality of Limassol's festival.</p></div>
-        <div class="cs-event"><time>8 November 2026</time><h5>1st CUT Student Fashion Show</h5><p>Contributed three pairs of handmade earrings created from recycled materials especially for the event.</p></div>
-      </div>
-      <div class="cs-note">*Instagram figures reflect the profile snapshot shared for this portfolio update (295 posts and 1,690 followers); they are not presented as lifetime performance metrics. The recycled-material earrings were a special event contribution, separate from the brand's regular stainless steel collections.</div>
-      <div class="cs-actions">
-        <a href="https://christianaandreou.github.io/zirconzone/" target="_blank" rel="noopener">Explore the brand website ↗</a>
-        <a class="secondary" href="https://www.instagram.com/zirconzone/" target="_blank" rel="noopener">Instagram ↗</a>
-        <a class="secondary" href="https://christianaandreou.github.io/zirconzone/events.html" target="_blank" rel="noopener">Markets &amp; events ↗</a>
-      </div>
+    <div class="cs-section-title"><small>WHAT I DO</small><h4>From the first idea to every detail.</h4></div>
+    <div class="cs-cards">
+      <div class="cs-card"><div class="cs-icon">✳</div><h5>Brand identity</h5><p>Logo creation, visual identity and a consistent brand look across every touchpoint.</p></div>
+      <div class="cs-card"><div class="cs-icon">◇</div><h5>Product curation</h5><p>Collection research and selection, product styling, plus assembly and customisation of selected pieces.</p></div>
+      <div class="cs-card"><div class="cs-icon">◉</div><h5>Photography &amp; content</h5><p>Product shoots, model imagery, visual storytelling and social media content.</p></div>
+      <div class="cs-card"><div class="cs-icon">↗</div><h5>Website development</h5><p>Designed and built the online shop from scratch; manage listings and ongoing updates.</p></div>
+      <div class="cs-card"><div class="cs-icon">▤</div><h5>Social media</h5><p>Content planning, posts, stories, product communication and community management.</p></div>
+      <div class="cs-card"><div class="cs-icon">♡</div><h5>Customer experience</h5><p>Direct messages, product guidance, customer relationships and order coordination.</p></div>
+      <div class="cs-card"><div class="cs-icon">□</div><h5>Packaging</h5><p>Product presentation and packaging details that complete the unboxing experience.</p></div>
+      <div class="cs-card"><div class="cs-icon">⌖</div><h5>Markets &amp; events</h5><p>Market research, event participation, display preparation, in-person sales and customer interaction.</p></div>
     </div>
-  </div>
+    <div class="cs-section-title"><small>BEYOND DIGITAL</small><h4>Meeting the community in person.</h4></div>
+    <div class="cs-events">
+      <div class="cs-event"><time>29 November 2025</time><h5>Orama Market</h5><p>My first market experience, introducing the brand to a community of independent creators and innovative ideas.</p></div>
+      <div class="cs-event"><time>9 May 2026</time><h5>For You(th) Festival</h5><p>Second market participation, as part of the Municipality of Limassol festival.</p></div>
+      <div class="cs-event"><time>8 November 2026</time><h5>1st CUT Student Fashion Show</h5><p>Created and contributed three pairs of handmade earrings from recycled materials especially for the event.</p></div>
+    </div>
+    <p class="cs-footnote">The recycled-material earrings were a special contribution for the fashion show, separate from Zircon Zone's regular stainless steel collections.</p>
+    <div class="cs-actions">
+      <a href="https://christianaandreou.github.io/zirconzone/" target="_blank" rel="noopener">Explore the website ↗</a>
+      <a class="secondary" href="https://www.instagram.com/zirconzone/" target="_blank" rel="noopener">Instagram ↗</a>
+      <a class="secondary" href="https://christianaandreou.github.io/zirconzone/events.html" target="_blank" rel="noopener">Markets &amp; events ↗</a>
+    </div>
+  </article>
 </div></section>
 
 <!-- PART 04 -->
