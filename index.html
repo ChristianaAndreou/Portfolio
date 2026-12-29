@@ -552,6 +552,10 @@ footer{font-size:12px}
 .cs-gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
 .cs-gallery figure:hover img{transform:scale(1.035)}
 .cs-gallery figure:nth-child(6){grid-column:2/4}
+.cs-gallery-featured{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(240px,32vw,390px);margin-top:20px}
+.cs-gallery-featured figure:first-child{grid-row:auto}
+.cs-gallery-featured figure:nth-child(2){grid-column:auto}
+
 .cs-section-title{display:flex;align-items:center;gap:13px;margin:34px 0 18px}
 .cs-section-title small{color:var(--blue);font-size:10px;font-weight:750;letter-spacing:.14em}
 .cs-section-title h4{font-family:var(--disp);font-size:clamp(22px,3vw,30px);letter-spacing:-.035em;margin:0}
@@ -791,14 +795,11 @@ footer{font-size:12px}
       </div>
       <div class="cs-brandmark"><img src="https://christianaandreou.github.io/zirconzone/images/web/logo.png" alt="Zircon Zone logo" loading="lazy"></div>
     </div>
-    <div class="cs-gallery">
-      <figure><img src="assets/img/zirconzone/01.jpg" alt="Zircon Zone jewellery campaign" loading="lazy"></figure>
-      <figure><img src="assets/img/zirconzone/02.jpg" alt="Zircon Zone model and product styling" loading="lazy"></figure>
-      <figure><img src="assets/img/zirconzone/03.jpg" alt="Zircon Zone product photography" loading="lazy"></figure>
-      <figure><img src="assets/img/zirconzone/04.jpg" alt="Zircon Zone jewellery collection" loading="lazy"></figure>
-      <figure><img src="assets/img/zirconzone/05.jpg" alt="Zircon Zone branded content" loading="lazy"></figure>
-      <figure><img src="assets/img/zirconzone/06.jpg" alt="Zircon Zone lifestyle photography" loading="lazy"></figure>
-      <figure><img src="assets/img/zirconzone/07.jpg" alt="Zircon Zone product details" loading="lazy"></figure>
+    <div class="cs-section-title"><small>CAMPAIGN VISUALS</small><h4>Product photography &amp; model styling.</h4></div>
+    <p class="desc">Selected campaign imagery highlighting the creative direction and model-led product photography developed for the brand.</p>
+    <div class="cs-gallery cs-gallery-featured">
+      <figure><img src="assets/img/zirconzone/02.jpg" alt="Zircon Zone model-led jewellery photography" loading="lazy"></figure>
+      <figure><img src="assets/img/zirconzone/05.jpg" alt="Zircon Zone lifestyle and product styling" loading="lazy"></figure>
     </div>
     <div class="cs-section-title"><small>WHAT I DO</small><h4>From the first idea to every detail.</h4></div>
     <div class="cs-cards">
