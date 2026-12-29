@@ -336,6 +336,130 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
   .lb .p,.lb .n{top:auto;bottom:20px;transform:none}
   .mtrack img{height:110px}
 }
+
+/* ---------- refined editorial portfolio ---------- */
+:root{--pad:clamp(22px,4vw,54px);--max:1320px;--r:16px}
+body{letter-spacing:-.012em}
+.wrap{max-width:var(--max)}
+nav{top:18px}
+.navbar{padding:8px 9px 8px 13px;box-shadow:0 12px 36px -24px rgba(11,11,12,.32)}
+.brand{letter-spacing:-.025em}
+.brand i{background:var(--blue);border-radius:9px}
+.menu button,.menu a.top{font-size:13px;letter-spacing:-.01em}
+.btn{padding:13px 21px;letter-spacing:-.01em}
+.btn.blue{background:var(--blue)}
+.btn.ghost{background:rgba(255,255,255,.82)}
+.hero{padding:156px 0 0;overflow:hidden}
+.hero:before{background:radial-gradient(520px 420px at 88% 18%,rgba(31,78,232,.085),transparent 72%),radial-gradient(480px 300px at 6% 85%,rgba(31,78,232,.045),transparent 72%)}
+.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:clamp(38px,6vw,90px);align-items:center;min-height:570px;position:relative}
+.hero-copy{padding:12px 0 46px;position:relative;z-index:2}
+.hero-kicker{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.13em;font-weight:700;color:var(--grey);margin-bottom:30px}
+.hero-kicker span,.note-dot{width:7px;height:7px;border-radius:50%;background:#35a66b;box-shadow:0 0 0 4px rgba(53,166,107,.12)}
+.hero h1{font-size:clamp(64px,8.5vw,120px);line-height:.88;letter-spacing:-.075em;margin-bottom:26px}
+.hero h1 span{color:var(--blue)}
+.hero-role{font-family:var(--disp);font-size:clamp(18px,2vw,24px);font-weight:600;letter-spacing:-.035em;margin-bottom:14px}
+.hero-role i{font-style:normal;color:var(--blue);padding:0 4px}
+.hero .lead{font-size:clamp(16px,1.35vw,19px);max-width:590px;line-height:1.72}
+.hero .lead b{font-weight:650}
+.hero-specialisms{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.hero-specialisms span{font-size:11.5px;font-weight:600;color:var(--ink2);border:1px solid var(--line);background:rgba(255,255,255,.72);padding:7px 11px;border-radius:999px}
+.hero .ctas{margin-top:30px}
+.hero-visual{height:530px;position:relative;max-width:570px;width:100%;margin-left:auto}
+.hero-photo{position:absolute;margin:0;overflow:hidden;background:var(--soft);border:7px solid #fff;box-shadow:0 24px 70px -38px rgba(11,11,12,.42)}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-photo-main{width:63%;height:78%;left:5%;top:5%;border-radius:5px;transform:rotate(-3deg);z-index:2}
+.hero-photo-side{width:43%;height:58%;right:1%;top:1%;border-radius:5px;transform:rotate(4deg);z-index:1}
+.hero-photo-small{width:42%;height:39%;right:4%;bottom:3%;border-radius:5px;transform:rotate(-2deg);z-index:3}
+.hero-note{position:absolute;z-index:4;left:0;bottom:15%;display:flex;align-items:center;gap:11px;padding:13px 17px;background:#fff;border:1px solid var(--line);box-shadow:0 15px 40px -24px rgba(11,11,12,.35);font-family:var(--disp);font-weight:600;font-size:14px}
+.hero-index{position:absolute;right:0;bottom:-4px;display:flex;gap:14px;align-items:center;font-size:10px;letter-spacing:.12em;color:var(--grey);font-weight:700}
+.hero-index b{color:var(--black);font-weight:700}
+.hero-bottom{display:flex;align-items:center;gap:15px;padding-top:16px;padding-bottom:15px;font-size:9px;letter-spacing:.15em;font-weight:700;color:var(--grey2)}
+.hero-line{height:1px;background:var(--line);flex:1}
+.hero .marquee{padding:25px 0 34px}
+.mtrack{gap:10px;animation-duration:75s}
+.mtrack img{height:104px;border-radius:5px;box-shadow:none}
+.intro-band{padding:76px 0 84px;background:var(--soft)}
+.intro-grid{display:grid;grid-template-columns:.8fr 1.2fr;column-gap:70px;row-gap:36px;align-items:start}
+.intro-label span{display:block;color:var(--blue);font-size:10px;font-weight:700;letter-spacing:.14em;margin-bottom:13px}
+.intro-label b{font-family:var(--disp);font-size:clamp(25px,3vw,38px);line-height:1.08;letter-spacing:-.045em;max-width:300px;display:block}
+.intro-grid>p{font-size:clamp(16px,1.5vw,20px);line-height:1.65;color:var(--grey);max-width:690px}
+.intro-pillars{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #dfe2e7}
+.intro-pillars>div{padding:22px 24px 0 0;display:grid;grid-template-columns:34px 1fr;column-gap:10px;align-items:baseline}
+.intro-pillars>div+div{border-left:1px solid #dfe2e7;padding-left:24px}
+.intro-pillars span{grid-row:span 2;color:var(--blue);font-size:11px;font-weight:700}
+.intro-pillars b{font-family:var(--disp);font-size:20px;letter-spacing:-.03em}
+.intro-pillars small{color:var(--grey);font-size:12px}
+.part{background:#101114}
+.part .wrap{padding-top:76px;padding-bottom:76px;grid-template-columns:auto 1fr auto;gap:26px}
+.part .pn{font-size:clamp(58px,8vw,112px);-webkit-text-stroke:1px rgba(255,255,255,.25)}
+.part h2{font-size:clamp(36px,5.2vw,70px)}
+.part h2 span{color:var(--blue-light)}
+.part p{font-size:13px;line-height:1.6}
+.proj{padding:86px 0 94px}
+.proj.alt{background:#f6f7f9}
+.ph{margin-bottom:32px}
+.kick{font-size:11px;letter-spacing:.07em;text-transform:uppercase}
+.proj h3{font-size:clamp(36px,4.7vw,64px);letter-spacing:-.055em}
+.proj .desc{font-size:16px;line-height:1.7;max-width:660px}
+.pill{font-size:11px;padding:6px 11px}
+.rail{gap:14px;padding-bottom:22px}
+.slide{border-radius:5px;box-shadow:0 10px 32px -26px rgba(11,11,12,.35)}
+.sites{gap:18px}
+.site{border-radius:5px;padding:8px;box-shadow:none}
+.site:hover{transform:translateY(-4px);box-shadow:0 20px 50px -35px rgba(11,11,12,.4)}
+.screen{border-radius:3px}
+.site .inf{padding:17px 9px 10px}
+.site h4{font-size:20px}
+.lookh h4{letter-spacing:-.04em}
+#about{padding:90px 0 100px}
+#about h2{font-size:clamp(32px,4vw,54px)}
+.card{border-radius:5px;background:#f6f7f9}
+.sem{border-radius:5px}
+.ev{border-radius:5px}
+.ev.hl{background:var(--blue)}
+.contact{border-radius:5px;padding:clamp(42px,6vw,78px)}
+.contact h2{font-size:clamp(42px,5.8vw,78px)}
+footer{font-size:12px}
+.rv{transform:translateY(16px);transition-duration:.65s}
+@media (max-width:1000px){
+  .hero{padding-top:124px}
+  .hero-grid{grid-template-columns:1fr;gap:12px;min-height:0}
+  .hero-copy{padding:12px 0 0}
+  .hero-visual{height:430px;max-width:520px;margin:12px auto 10px}
+  .hero-bottom{padding-top:8px}
+  .intro-grid{grid-template-columns:1fr;gap:22px}
+  .intro-pillars{grid-column:1}
+  .part .wrap{grid-template-columns:1fr;gap:10px}
+  .part p{text-align:left}
+  .proj{padding:66px 0 72px}
+}
+@media (max-width:600px){
+  .hero{padding-top:112px}
+  .hero h1{font-size:clamp(58px,16vw,88px)}
+  .hero-kicker{font-size:9px;margin-bottom:22px}
+  .hero-role{font-size:18px}
+  .hero-visual{height:340px}
+  .hero-photo{border-width:5px}
+  .hero-note{font-size:12px;padding:10px 12px;bottom:13%}
+  .hero-index{font-size:8px;gap:8px}
+  .hero-bottom{font-size:8px;gap:8px}
+  .hero .marquee{padding:18px 0 26px}
+  .mtrack img{height:82px}
+  .intro-band{padding:54px 0 60px}
+  .intro-pillars{grid-template-columns:1fr;gap:0}
+  .intro-pillars>div,.intro-pillars>div+div{border-left:0;border-top:1px solid #dfe2e7;padding:15px 0 0}
+  .intro-pillars>div:first-child{border-top:0}
+  .part .wrap{padding-top:48px;padding-bottom:48px}
+  .part .pn{font-size:58px}
+  .part h2{font-size:40px}
+  .evpics{height:300px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .rv{opacity:1;transform:none}
+}
+
 </style>
 </head>
 <body>
@@ -343,7 +467,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
 <nav><div class="navbar">
   <a href="#top" class="brand"><i>CA</i>Christiana Andreou</a>
   <ul class="menu">
-    <li class="dd"><button type="button">Content Creation <span class="car"></span></button>
+    <li class="dd"><button type="button">Content <span class="car"></span></button>
       <div class="drop">
         <a href="#ugc">Food &amp; Drinks · UGC</a><a href="#zirconzone">ZirconZone</a><a href="#nature">Nature &amp; Places</a><a href="#brandwaves">Brand Waves</a><a href="#neura">Neura Energy</a><a href="#araxe">Άραξε και Άκου</a><a href="#djshep">DJ Shep</a>
       </div></li>
@@ -351,8 +475,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
       <div class="drop"><a href="#boucles">Boucles Project</a><a href="#prozis">Prozis</a></div></li>
     <li class="dd"><button type="button">Websites <span class="car"></span></button>
       <div class="drop"><a href="#site-zirconzone">ZirconZone</a><a href="#site-xdmarcoms">XDMarComs · CUT</a><a href="#site-chronospace">ChronoSpace Ltd</a></div></li>
-    <li><a href="#fashion" class="top">Volunteer</a></li>
-    <li><a href="#events" class="top">Events</a></li>
+    <li><a href="#fashion" class="top">Creative projects</a></li>
     <li><a href="#about" class="top">About</a></li>
   </ul>
   <a href="#contact" class="btn">Let's talk</a>
@@ -360,7 +483,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
 </div></nav>
 
 <div class="mpanel">
-  <h6>Content Creation</h6>
+  <h6>Content &amp; collaborations</h6>
   <a href="#ugc">Food &amp; Drinks · UGC</a><a href="#zirconzone">ZirconZone</a><a href="#nature">Nature &amp; Places</a><a href="#brandwaves">Brand Waves</a><a href="#neura">Neura Energy</a><a href="#araxe">Άραξε και Άκου</a><a href="#djshep">DJ Shep</a>
   <h6>PR</h6><a href="#boucles">Boucles Project</a><a href="#prozis">Prozis</a>
   <h6>More</h6><a href="#websites">Websites</a><a href="#fashion">Volunteer</a><a href="#events">Events</a><a href="#about">About</a><a href="#contact">Contact</a>
@@ -368,26 +491,41 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
 
 <!-- HERO -->
 <header class="hero" id="top">
-  <div class="wrap">
-    <div>
-      <h1 class="rv">Christiana <span>Andreou</span></h1>
-      <p class="lead rv"><b>Marketing Communications Specialist &amp; Content Creator</b> with a background in web &amp; tech. I make social content, photography and websites for brands, from strategy to the final post.</p>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="hero-kicker rv"><span></span> LIMASSOL, CYPRUS · AVAILABLE FOR PROJECTS</div>
+      <h1 class="rv">Christiana<br><span>Andreou.</span></h1>
+      <p class="hero-role rv">Marketing Communications Specialist <i>×</i> Creative Content Creator</p>
+      <p class="lead rv">I bring together <b>strategy, creative content and digital execution</b> to help brands communicate with clarity and personality — from the first idea to the final experience.</p>
+      <div class="hero-specialisms rv"><span>Content &amp; storytelling</span><span>Digital marketing</span><span>Web design &amp; development</span></div>
       <div class="ctas rv">
-        <a href="#content" class="btn blue">View my work</a>
-        <a href="#contact" class="btn ghost">Get in touch</a>
+        <a href="#content" class="btn blue">Explore selected work <span aria-hidden="true">↗</span></a>
+        <a href="#contact" class="btn ghost">Let's connect</a>
       </div>
     </div>
-  </div>
-  <div class="wrap">
-    <div class="stats rv">
-      <div class="stat"><b>5</b><span>brands in content creation</span></div>
-      <div class="stat"><b>2</b><span>PR collaborations</span></div>
-      <div class="stat"><b>3</b><span>websites designed &amp; built</span></div>
-      <div class="stat"><b>MSc</b><span>Digital Marketing Communications</span></div>
+    <div class="hero-visual rv" aria-label="A selection of creative and digital work">
+      <figure class="hero-photo hero-photo-main"><img src="assets/img/ugc/01.jpg" alt="Lifestyle food and drink content"></figure>
+      <figure class="hero-photo hero-photo-side"><img src="assets/img/nature/03.jpg" alt="Nature and landscape photography"></figure>
+      <figure class="hero-photo hero-photo-small"><img src="assets/img/brandwaves/02.jpg" alt="Brand Waves creative content"></figure>
+      <div class="hero-note"><span class="note-dot"></span><span>Creative, with purpose.</span></div>
+      <div class="hero-index">SELECTED WORK <b>2024 — 2026</b></div>
     </div>
   </div>
+  <div class="hero-bottom wrap"><span>SCROLL TO EXPLORE</span><span class="hero-line"></span><span>STRATEGY · CONTENT · DIGITAL</span></div>
   <div class="marquee"><div class="mtrack" id="mtrack"></div></div>
 </header>
+
+<section class="intro-band" aria-label="Creative approach">
+  <div class="wrap intro-grid">
+    <div class="intro-label"><span>01 / APPROACH</span><b>One connected skill set.</b></div>
+    <p>Good digital work needs more than a polished post. It needs a clear idea, an understanding of the audience and thoughtful execution across every touchpoint.</p>
+    <div class="intro-pillars">
+      <div><span>01</span><b>Think</b><small>Research &amp; strategy</small></div>
+      <div><span>02</span><b>Create</b><small>Content &amp; storytelling</small></div>
+      <div><span>03</span><b>Build</b><small>Websites &amp; experiences</small></div>
+    </div>
+  </div>
+</section>
 
 <!-- PART 01 -->
 <div class="part" id="content"><div class="wrap">
@@ -397,9 +535,9 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
 <section class="proj alt" id="ugc">
   <div class="wrap"><div class="ph">
     <div>
-      <div class="kick">UGC<em> · Food &amp; drinks · Cyprus</em></div>
+      <div class="kick">CREATOR CONTENT <em>· Food, lifestyle &amp; hospitality · Cyprus</em></div>
       <h3 class="rv">Food &amp; Drinks</h3>
-      <p class="desc rv">User-generated content I shoot when I go out to restaurants, cafés, bakeries and beach bars across Cyprus. I share it as Instagram stories with location tags and brand mentions.</p>
+      <p class="desc rv">Lifestyle-led content for cafés, restaurants, bakeries and places around Cyprus. My approach combines natural photography, short-form video and authentic storytelling that helps audiences picture the experience.</p>
       <div class="pills rv"><span class="pill">UGC</span><span class="pill">Food photography</span><span class="pill">Instagram Stories</span><span class="pill">Hospitality</span></div>
     </div>
     <div class="ctrl" data-for="ugc"></div>
@@ -411,7 +549,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
     <div>
       <div class="kick">Product photography<em></em></div>
       <h3 class="rv">ZirconZone</h3>
-      <p class="desc rv">A lifestyle photoshoot with models for ZirconZone, a stainless steel jewelry brand, showing its men's and women's collections and brand cards.</p>
+      <p class="desc rv">A lifestyle product shoot for an online stainless steel jewellery brand, featuring model-led visuals, men's and women's pieces and branded details.</p>
       <div class="pills rv"><span class="pill">Photoshoot</span><span class="pill">Product &amp; lifestyle</span><span class="pill">Models</span><span class="pill">Jewelry</span></div>
     </div>
     <div class="ctrl" data-for="zirconzone"></div>
@@ -421,9 +559,9 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
 <section class="proj alt" id="nature">
   <div class="wrap"><div class="ph">
     <div>
-      <div class="kick">Photography<em> · Nature &amp; places · Cyprus</em></div>
+      <div class="kick">PHOTOGRAPHY <em>· Nature, outdoors &amp; places · Cyprus</em></div>
       <h3 class="rv">Nature &amp; Places</h3>
-      <p class="desc rv">Landscape and lifestyle photography from around Cyprus: coastlines, mountain villages, seasons and small details, shot with an eye for light, colour and composition.</p>
+      <p class="desc rv">A visual collection of coastlines, mountain trails, villages and small details from around Cyprus. This work reflects my interest in nature, hiking and outdoor exploration, with a focus on light, colour and visual storytelling.</p>
       <div class="pills rv"><span class="pill">Landscape photography</span><span class="pill">Composition &amp; light</span><span class="pill">Visual storytelling</span><span class="pill">Destination content</span></div>
     </div>
     <div class="ctrl" data-for="nature"></div>
@@ -435,7 +573,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
     <div>
       <div class="kick">Content creation<em></em></div>
       <h3 class="rv">Brand Waves</h3>
-      <p class="desc rv">Posts I designed for Brand Waves, a digital marketing agency, presenting its services, web design, product photography and social media management.</p>
+      <p class="desc rv">Creative direction and social content for my own digital marketing brand, presenting its services through a consistent visual identity, campaign-style graphics and product imagery.</p>
       <div class="pills rv"><span class="pill">Content creation</span><span class="pill">Graphic design</span><span class="pill">Instagram posts</span></div>
     </div>
     <div class="ctrl" data-for="brandwaves"></div>
@@ -447,7 +585,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
     <div>
       <div class="kick">Internship<em> · Jul – Aug 2026</em></div>
       <h3 class="rv">Neura Energy</h3>
-      <p class="desc rv">Social media posts I created during my internship at Neura Energy, an AI energy-management company. I turned technical topics such as battery optimisation, demand response and smart buildings into clear, on-brand visuals.</p>
+      <p class="desc rv">B2B marketing content created during my 2026 internship at Neura.Energy. I translated complex topics including battery optimisation, demand response and smart buildings into accessible, on-brand social visuals.</p>
       <div class="pills rv"><span class="pill">Social media content</span><span class="pill">Infographics</span><span class="pill">Carousels</span><span class="pill">B2B · Energy tech</span></div>
     </div>
     <div class="ctrl" data-for="neura"></div>
@@ -502,7 +640,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
     <div>
       <div class="kick">PR collaboration<em></em></div>
       <h3 class="rv">Prozis</h3>
-      <p class="desc rv">PR content for Prozis, the sportswear and nutrition brand: outfit photos, a lifestyle Reel, a story with a product link, a product shot of its protein bars, and a short slow-motion clip.</p>
+      <p class="desc rv">A creator collaboration featuring sportswear and nutrition products through outfit photography, lifestyle video, Instagram Stories and product-focused content.</p>
       <div class="pills rv"><span class="pill">Photography</span><span class="pill">Product content</span><span class="pill">Instagram Stories</span><span class="pill">Sportswear &amp; nutrition</span></div>
     </div>
     <div class="ctrl" data-for="prozis"></div>
@@ -518,8 +656,9 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
 
 <section class="proj" id="websites"><div class="wrap">
   <div class="ph"><div>
-    <div class="kick">Web design &amp; development</div>
-    <h3 class="rv">Selected websites</h3>
+    <div class="kick">DIGITAL EXPERIENCES <em>· Design &amp; development</em></div>
+    <h3 class="rv">Designed to work.<br>Built to connect.</h3>
+    <p class="desc rv">A selection of websites I've designed and developed, bringing together structure, visual design and clear communication.</p>
   </div></div>
   <div class="sites" id="siteGrid"></div>
 </div></section>
@@ -562,7 +701,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
 
 <!-- PART 05 EVENTS -->
 <div class="part"><div class="wrap">
-  <div class="pn">05</div><h2>Events <span>&amp; Conferences</span></h2><p>Exhibitions, festivals and marketing conferences I took part in.</p>
+  <div class="pn">05</div><h2>Events <span>&amp; Ideas</span></h2><p>Selected exhibitions, festivals and industry events.</p>
 </div></div>
 
 <section class="proj" id="events"><div class="wrap">
@@ -571,7 +710,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
 
 <!-- PART 06 -->
 <div class="part"><div class="wrap">
-  <div class="pn">06</div><h2>About <span>me</span></h2><p>Experience, education, awards and certificates.</p>
+  <div class="pn">06</div><h2>About <span>me</span></h2><p>The experience and thinking behind the work.</p>
 </div></div>
 
 <section id="about"><div class="wrap">
@@ -581,8 +720,8 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
       <h2>Communication &amp; digital marketing, <span class="bl">from strategy to content.</span></h2>
     </div>
     <div class="rv ab-text">
-      <p>I hold an MSc in Experiential &amp; Digital Marketing Communications and a BA in Communication &amp; Internet Studies from Cyprus University of Technology.</p>
-      <p>I combine creative work (content, design, photography and websites) with research and data skills. My research on AI and social media received a Best Paper Award at SMAP 2025.</p>
+      <p>I'm a Limassol-based marketing communications specialist and creative content creator with an MSc in Experiential &amp; Digital Marketing Communications and a BA in Communication &amp; Internet Studies from Cyprus University of Technology.</p>
+      <p>My work sits at the intersection of communication, creativity and technology. I create content, develop digital experiences and bring a research-led perspective to how brands connect with people. My academic research on AI and social media received the Best Paper Award at SMAP 2025.</p>
     </div>
   </div>
 
@@ -694,7 +833,7 @@ footer{padding:30px 0 40px;font-size:13px;color:var(--grey2);display:flex;justif
     <div>
       <div class="k">Contact</div>
       <h2>Let's work <span>together.</span></h2>
-      <p>Open to career opportunities in Cyprus across Digital Marketing, Social Media Management, Content Creation, Web Design & Development, and other technology-related fields.</p>
+      <p>Available for marketing and content roles, freelance projects and brand collaborations. If you have a project that needs thoughtful strategy, engaging content or a strong digital presence, I'd love to hear about it.</p>
     </div>
     <div class="clinks">
       <a id="mailA" href="#">Email <span id="mailT"></span></a>
